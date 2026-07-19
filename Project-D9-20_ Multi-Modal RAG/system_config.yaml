@@ -1,0 +1,21 @@
+app: TechCorp HR System
+database:
+  host: db.techcorp.internal
+  name: techcorp_hr
+  pool_size: 20
+  port: 5432
+  ssl: true
+environment: production
+features:
+  cohere_reranking: true
+  langsmith_tracing: true
+  multimodal_rag: true
+  ragas_evaluation: true
+notifications:
+  email: hr-alerts@techcorp.in
+  slack_channel: '#hr-analytics'
+thresholds:
+  attrition_alert_pct: 18.0
+  min_context_precision: 0.75
+  min_ragas_faithfulness: 0.8
+version: 3.2.1

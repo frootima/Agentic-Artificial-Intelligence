@@ -1,0 +1,55 @@
+# ============================================================
+#  ADVANCED RAG CAPSTONE — REQUIREMENTS
+#  Python 3.11 or 3.12 recommended
+#  Install: pip install -r requirements_advanced_rag_capstone.txt
+# ============================================================
+
+# ── Core (every module degrades gracefully without these, but
+#    real LLM calls / real embeddings need them) ──────────────
+python-dotenv>=1.0.0,<2.0.0
+pydantic>=2.0.0,<3.0.0
+
+# ── LangChain (used by hybrid_router.py's real LLM path and
+#    semantic_cache.py's real embeddings path) ─────────────────
+langchain>=0.3.0,<0.4.0
+langchain-openai>=0.2.0,<0.3.0
+langchain-core>=0.3.0,<0.4.0
+
+# ── Observability (optional — local Tracer in observability.py
+#    always works without this; install for the LangSmith web UI) ─
+langsmith>=0.1.0
+
+# ── Evaluation (optional — for wiring real RAGAS/DeepEval scores
+#    into observability.py's EvalRun, per D13_1/D13_5) ──────────
+ragas>=0.1.0
+deepeval>=0.20.0
+
+# ── Streamlit UI (app.py) ───────────────────────────────────────
+streamlit>=1.30.0
+
+# ── Vector store (for a REAL _mock_retrieve() replacement in
+#    pipeline.py — swap in your existing techcorp_hr_vectordb) ──
+chromadb>=0.4.0
+
+# ── Multimodal bridge (multimodal_bridge.py) ────────────────────
+# The multimodal_rag/ sibling system has its OWN requirements file:
+#   ../multimodal_rag/requirements_multimodal.txt
+# Install that separately if you want the multimodal route to be
+# fully live (Weaviate + CLIP + Whisper, etc). The bridge degrades
+# gracefully and reports unavailable without it.
+
+# ============================================================
+# QUICK START
+# ============================================================
+# 1. pip install -r requirements_advanced_rag_capstone.txt
+# 2. Copy your .env (OPENAI_API_KEY, optionally LANGCHAIN_API_KEY,
+#    TAVILY_API_KEY) into this folder or its parent
+# 3. Self-test every module (works with ZERO API keys, offline):
+#      python semantic_cache.py
+#      python security.py
+#      python self_correcting_retrieval.py
+#      python hybrid_router.py
+#      python observability.py
+#      python multimodal_bridge.py
+#      python pipeline.py          <- the full integrated pipeline
+# 4. streamlit run app.py          <- interactive UI

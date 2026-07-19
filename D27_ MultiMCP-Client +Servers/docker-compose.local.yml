@@ -1,0 +1,59 @@
+# docker-compose.local.yml — Run all services locally with Docker
+# Usage: docker-compose -f deploy/docker-compose.local.yml up
+
+version: '3.9'
+
+services:
+  health-mcp:
+    build:
+      context: ..
+      dockerfile: services/health-mcp/Dockerfile
+    ports: ["6271:6271"]
+    environment:
+      - TRANSPORT=http
+      - DATA_GOV_IN_KEY=${DATA_GOV_IN_KEY:-}
+      - AGENTOPS_API_KEY=${AGENTOPS_API_KEY:-}
+    volumes:
+      - ../shared/data:/app/shared/data:ro
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:6271/health"]
+      interval: 30s
+
+  agriculture-mcp:
+    build:
+      context: ..
+      dockerfile: services/agriculture-mcp/Dockerfile
+    ports: ["6272:6272"]
+    environment:
+      - TRANSPORT=http
+      - DATA_GOV_IN_KEY=${DATA_GOV_IN_KEY:-}
+      - AGENTOPS_API_KEY=${AGENTOPS_API_KEY:-}
+    volumes:
+      - ../shared/data:/app/shared/data:ro
+
+  alerts-mcp:
+    build:
+      context: ..
+      dockerfile: services/alerts-mcp/Dockerfile
+    ports: ["6273:6273"]
+    environment:
+      - TRANSPORT=http
+      - SUPABASE_URL=${SUPABASE_URL:-}
+      - SUPABASE_KEY=${SUPABASE_KEY:-}
+      - AGENTOPS_API_KEY=${AGENTOPS_API_KEY:-}
+    volumes:
+      - ../shared/data:/app/shared/data
+
+  orchestrator:
+    build:
+      context: ..
+      dockerfile: services/orchestrator/Dockerfile
+    ports: ["8001:8001"]
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - HEALTH_MCP_URL=http://health-mcp:6271/mcp
+      - AGRICULTURE_MCP_URL=http://agriculture-mcp:6272/mcp
+      - ALERTS_MCP_URL=http://alerts-mcp:6273/mcp
+      - AGENTOPS_API_KEY=${AGENTOPS_API_KEY:-}
+      - LANGCHAIN_API_KEY=${LANGCHAIN_API_KEY:-}
+    depends_on: [health-mcp, agriculture-mcp, alerts-mcp]

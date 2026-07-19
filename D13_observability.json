@@ -1,0 +1,186 @@
+{
+  "summary": {
+    "total_queries": 3,
+    "avg_latency_s": 0.22,
+    "max_latency_s": 0.25,
+    "total_cost_inr": 0.0091,
+    "avg_cost_inr": 0.003,
+    "slowest_step": "llm_generate",
+    "step_avg_latency": {
+      "router_classify": 0.08,
+      "embed_question": 0.12,
+      "vector_search": 0.09,
+      "llm_generate": 1.567
+    }
+  },
+  "traces": [
+    {
+      "trace_id": "945794fb",
+      "question": "What is the employee attrition rate?",
+      "started_at": "2026-06-16T08:51:18.216176",
+      "steps": [
+        {
+          "step": "router_classify",
+          "latency_s": 0.08,
+          "tokens": 45,
+          "cost_inr": 0.0003,
+          "meta": {
+            "technique": "simple",
+            "collections": [
+              "HR Analytics"
+            ]
+          }
+        },
+        {
+          "step": "embed_question",
+          "latency_s": 0.12,
+          "tokens": 12,
+          "cost_inr": 0.0001,
+          "meta": {}
+        },
+        {
+          "step": "vector_search",
+          "latency_s": 0.09,
+          "tokens": 0,
+          "cost_inr": 0.0,
+          "meta": {
+            "k": 3,
+            "collections": [
+              "HR Analytics"
+            ]
+          }
+        },
+        {
+          "step": "llm_generate",
+          "latency_s": 1.3,
+          "tokens": 180,
+          "cost_inr": 0.0022,
+          "meta": {
+            "model": "gpt-4o-mini",
+            "technique": "simple"
+          }
+        }
+      ],
+      "total_latency_s": 0.21,
+      "total_tokens": 237,
+      "total_cost_inr": 0.0026,
+      "answer_preview": "[Simulated answer for: What is the employee attrition rate?...]",
+      "sources": [
+        "HR Analytics"
+      ]
+    },
+    {
+      "trace_id": "2200658b",
+      "question": "Compare salary across job roles",
+      "started_at": "2026-06-16T08:51:18.432743",
+      "steps": [
+        {
+          "step": "router_classify",
+          "latency_s": 0.08,
+          "tokens": 45,
+          "cost_inr": 0.0003,
+          "meta": {
+            "technique": "mmr+multiquery",
+            "collections": [
+              "HR Analytics"
+            ]
+          }
+        },
+        {
+          "step": "embed_question",
+          "latency_s": 0.12,
+          "tokens": 12,
+          "cost_inr": 0.0001,
+          "meta": {}
+        },
+        {
+          "step": "vector_search",
+          "latency_s": 0.09,
+          "tokens": 0,
+          "cost_inr": 0.0,
+          "meta": {
+            "k": 3,
+            "collections": [
+              "HR Analytics"
+            ]
+          }
+        },
+        {
+          "step": "llm_generate",
+          "latency_s": 1.3,
+          "tokens": 180,
+          "cost_inr": 0.0022,
+          "meta": {
+            "model": "gpt-4o-mini",
+            "technique": "mmr+multiquery"
+          }
+        }
+      ],
+      "total_latency_s": 0.21,
+      "total_tokens": 237,
+      "total_cost_inr": 0.0026,
+      "answer_preview": "[Simulated answer for: Compare salary across job roles...]",
+      "sources": [
+        "HR Analytics"
+      ]
+    },
+    {
+      "trace_id": "5c656f7c",
+      "question": "Latest best practices for retention?",
+      "started_at": "2026-06-16T08:51:18.641154",
+      "steps": [
+        {
+          "step": "router_classify",
+          "latency_s": 0.08,
+          "tokens": 45,
+          "cost_inr": 0.0003,
+          "meta": {
+            "technique": "hyde+web",
+            "collections": [
+              "Web Reference",
+              "HR Analytics"
+            ]
+          }
+        },
+        {
+          "step": "embed_question",
+          "latency_s": 0.12,
+          "tokens": 12,
+          "cost_inr": 0.0001,
+          "meta": {}
+        },
+        {
+          "step": "vector_search",
+          "latency_s": 0.09,
+          "tokens": 0,
+          "cost_inr": 0.0,
+          "meta": {
+            "k": 3,
+            "collections": [
+              "Web Reference",
+              "HR Analytics"
+            ]
+          }
+        },
+        {
+          "step": "llm_generate",
+          "latency_s": 2.1,
+          "tokens": 280,
+          "cost_inr": 0.0035,
+          "meta": {
+            "model": "gpt-4o-mini",
+            "technique": "hyde+web"
+          }
+        }
+      ],
+      "total_latency_s": 0.25,
+      "total_tokens": 337,
+      "total_cost_inr": 0.0039,
+      "answer_preview": "[Simulated answer for: Latest best practices for retention?...]",
+      "sources": [
+        "Web Reference",
+        "HR Analytics"
+      ]
+    }
+  ]
+}

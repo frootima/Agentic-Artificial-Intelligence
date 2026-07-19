@@ -1,0 +1,141 @@
+{
+  "name": "D27 District AI — Multi-Server MCP Workflow",
+  "meta": {
+    "description": "n8n workflow calling 3 MCP servers in parallel. Health + Agriculture run concurrently, merge to determine risk, then call Alerts server if CRITICAL.",
+    "mcp_servers": {
+      "health":      "http://localhost:6271/mcp",
+      "agriculture": "http://localhost:6272/mcp",
+      "alerts":      "http://localhost:6273/mcp"
+    },
+    "how_to_run": [
+      "1. Start all 3 servers in 3 terminals",
+      "2. npx n8n → http://localhost:5678",
+      "3. Import this workflow JSON",
+      "4. Activate → trigger manually or wait for schedule"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "schedule",
+      "name": "Every 6 Hours",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [100, 300],
+      "parameters": { "rule": { "interval": [{"field":"hours","hoursInterval":6}] } }
+    },
+    {
+      "id": "districts",
+      "name": "Districts to Monitor",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [300, 300],
+      "parameters": { "jsCode": "return [{json:{district:'Marathwada'}},{json:{district:'Vidarbha'}},{json:{district:'Nalgonda'}},{json:{district:'Guntur'}}];" }
+    },
+    {
+      "id": "health-check",
+      "name": "Health MCP — Groundwater",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [520, 180],
+      "parameters": {
+        "method": "POST",
+        "url": "http://localhost:6271/mcp",
+        "sendHeaders": true,
+        "headerParameters": {"parameters": [{"name":"Content-Type","value":"application/json"},{"name":"X-API-Key","value":"health-dev-key-change-in-prod"}]},
+        "sendBody": true,
+        "contentType": "raw",
+        "rawContentType": "application/json",
+        "body": "={\"jsonrpc\":\"2.0\",\"method\":\"tools/call\",\"params\":{\"name\":\"get_groundwater_quality\",\"arguments\":{\"district\":\"{{ $json.district }}\"}},\"id\":1}",
+        "options": {"timeout": 30000}
+      }
+    },
+    {
+      "id": "agri-check",
+      "name": "Agriculture MCP — Food Security",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [520, 420],
+      "parameters": {
+        "method": "POST",
+        "url": "http://localhost:6272/mcp",
+        "sendHeaders": true,
+        "headerParameters": {"parameters": [{"name":"Content-Type","value":"application/json"},{"name":"X-API-Key","value":"agri-dev-key-change-in-prod"}]},
+        "sendBody": true,
+        "contentType": "raw",
+        "rawContentType": "application/json",
+        "body": "={\"jsonrpc\":\"2.0\",\"method\":\"tools/call\",\"params\":{\"name\":\"get_food_security_score\",\"arguments\":{\"district\":\"{{ $('Districts to Monitor').item.json.district }}\"}},\"id\":2}",
+        "options": {"timeout": 30000}
+      }
+    },
+    {
+      "id": "merge-risks",
+      "name": "Merge & Score Combined Risk",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [760, 300],
+      "parameters": {
+        "jsCode": "const hw = $('Health MCP — Groundwater').item.json?.result?.content?.[0]?.text;\nconst aw = $('Agriculture MCP — Food Security').item.json?.result?.content?.[0]?.text;\nlet health={}, agri={};\ntry{health=JSON.parse(hw||'{}');}catch(e){}\ntry{agri=JSON.parse(aw||'{}');}catch(e){}\nconst district=$('Districts to Monitor').item.json.district;\nconst RANKS={CRITICAL:4,HIGH:3,MODERATE:2,LOW:1,UNKNOWN:0};\nconst hr=health.alert_level||'UNKNOWN';\nconst ar=agri.risk_level||'UNKNOWN';\nconst overall=RANKS[hr]>=RANKS[ar]?hr:ar;\nreturn [{json:{district,overall_risk:overall,health_risk:hr,agriculture_risk:ar,is_critical:overall==='CRITICAL',is_high:overall==='HIGH',summary:`${district}: Overall=${overall} | Health=${hr} | Agriculture=${ar}`}}];"
+      }
+    },
+    {
+      "id": "if-critical",
+      "name": "IF CRITICAL or HIGH",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [980, 300],
+      "parameters": {
+        "conditions": {
+          "options": {"caseSensitive": false},
+          "conditions": [{"leftValue":"={{ $json.is_critical || $json.is_high }}","rightValue":true,"operator":{"type":"boolean","operation":"equals"}}]
+        }
+      }
+    },
+    {
+      "id": "log-alert",
+      "name": "Alerts MCP — Log Critical",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [1200, 180],
+      "parameters": {
+        "method": "POST",
+        "url": "http://localhost:6273/mcp",
+        "sendHeaders": true,
+        "headerParameters": {"parameters": [{"name":"Content-Type","value":"application/json"},{"name":"X-API-Key","value":"alerts-dev-key-change-in-prod"}]},
+        "sendBody": true,
+        "contentType": "raw",
+        "rawContentType": "application/json",
+        "body": "={\"jsonrpc\":\"2.0\",\"method\":\"tools/call\",\"params\":{\"name\":\"log_alert\",\"arguments\":{\"district\":\"{{ $json.district }}\",\"risk_level\":\"{{ $json.overall_risk }}\",\"alert_type\":\"FOOD_SECURITY\",\"details\":\"{{ $json.summary }}\"}},\"id\":3}"
+      }
+    },
+    {
+      "id": "format-critical",
+      "name": "Format Critical Alert",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1200, 380],
+      "parameters": {
+        "jsCode": "const d=$input.first().json;\nreturn [{json:{alert:`🚨 ${d.overall_risk} RISK — ${d.district}\\nHealth: ${d.health_risk} | Agriculture: ${d.agriculture_risk}\\n${d.summary}`,district:d.district,risk:d.overall_risk}}];"
+      }
+    },
+    {
+      "id": "log-routine",
+      "name": "Log Routine Status",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1200, 480],
+      "parameters": {
+        "jsCode": "const d=$input.first().json;\nconsole.log(`OK: ${d.district} — ${d.overall_risk}`);\nreturn [{json:{status:'ok',district:d.district,risk:d.overall_risk}}];"
+      }
+    }
+  ],
+  "connections": {
+    "Every 6 Hours":          {"main":[[{"node":"Districts to Monitor","type":"main","index":0}]]},
+    "Districts to Monitor":   {"main":[[{"node":"Health MCP — Groundwater","type":"main","index":0},{"node":"Agriculture MCP — Food Security","type":"main","index":0}]]},
+    "Health MCP — Groundwater":       {"main":[[{"node":"Merge & Score Combined Risk","type":"main","index":0}]]},
+    "Agriculture MCP — Food Security":{"main":[[{"node":"Merge & Score Combined Risk","type":"main","index":0}]]},
+    "Merge & Score Combined Risk":{"main":[[{"node":"IF CRITICAL or HIGH","type":"main","index":0}]]},
+    "IF CRITICAL or HIGH":    {"main":[[{"node":"Alerts MCP — Log Critical","type":"main","index":0}],[{"node":"Log Routine Status","type":"main","index":0}]]},
+    "Alerts MCP — Log Critical":{"main":[[{"node":"Format Critical Alert","type":"main","index":0}]]}
+  },
+  "settings": {"executionOrder":"v1"}
+}

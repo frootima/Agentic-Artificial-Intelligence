@@ -1,0 +1,62 @@
+# Precision Agriculture Advisory System — Requirements
+# pip install -r requirements_agriculture_agent.txt
+
+# Core agent frameworks
+openai-agents>=0.1.0
+langgraph>=0.2.0
+langchain-openai>=0.2.0
+langchain-tavily>=0.1.0
+langchain-core>=0.3.0
+python-dotenv>=1.0.0
+
+# Data science + ML
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0    # RandomForest crop recommendation model
+
+# HTTP (live weather API)
+requests>=2.31.0
+
+# Dataset download (optional)
+kaggle>=1.6.0
+
+# UI
+streamlit>=1.30.0
+
+# ── .env file needed: ─────────────────────────────────────────────
+#   OPENAI_API_KEY=sk-...
+#   TAVILY_API_KEY=tvly-...             (free at https://tavily.com)
+#   OPENWEATHER_API_KEY=...             (free at https://openweathermap.org — 1M calls/month)
+#   KAGGLE_USERNAME=...                 (optional — real 2200-sample dataset)
+#   KAGGLE_KEY=...                      (optional — from Kaggle account settings)
+#   LANGCHAIN_API_KEY=ls_...            (optional — LangSmith web UI tracing)
+#
+# ── Kaggle dataset: ──────────────────────────────────────────────
+#   Dataset: atharvaingle/crop-recommendation-dataset
+#   2200 real samples × 8 cols: N, P, K, temp, humidity, pH, rainfall, label
+#   22 crops, Indian agricultural data
+#   Without Kaggle keys: 2200-row synthetic dataset (same schema)
+#
+# ── OpenWeatherMap: ──────────────────────────────────────────────
+#   Free tier: 1M API calls/month, no credit card required
+#   Endpoints used: /data/2.5/weather (current) + /data/2.5/forecast (5-day)
+#   Without key: realistic district-specific synthetic weather values
+#
+# ── Run: ─────────────────────────────────────────────────────────
+#   python agriculture_agent.py                         # default (FARMER-001, Warangal)
+#   python agriculture_agent.py --farmer FARMER-002 --district Nizamabad
+#   python agriculture_agent.py --N 90 --P 42 --K 43 --district Hyderabad
+#   python agriculture_agent.py --auto-approve          # no interactive HITL
+#   AUTO_APPROVE=1 python agriculture_agent.py          # same via env var
+#   streamlit run agriculture_app.py                    # Streamlit UI
+#
+# ── Agent pipeline per advisory: ─────────────────────────────────
+#   1. OrchestratorAgent  — explicit investigation plan (D17 Planning)
+#   2. SoilAnalysisAgent  — nutrient analysis + episodic memory recall
+#   3. WeatherAgent       — live OWM API + 5-day forecast
+#   4. CropModelAgent     — RandomForest top-5 + 3-scenario ROI
+#   5. MarketAgent        — MSP 2025-26 + live Tavily commodity news
+#   6. RiskAgent          — D17 Reflection: challenges primary recommendation
+#   7. AdvisoryAgent      — farmer-facing plain-language output
+#   8. LangGraph HITL     — AUTO_ADVISE / AGRONOMIST_REVIEW / EXPERT_CALL
+#   + ObservabilityTracker per session (cost, latency, tier)

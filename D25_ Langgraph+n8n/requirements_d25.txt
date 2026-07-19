@@ -1,0 +1,57 @@
+# D25 Crop Failure & Food Security Alert — Requirements
+# pip install -r requirements_d25.txt
+
+# LangGraph + LangChain
+langgraph>=0.2.0
+langchain-openai>=0.1.0
+langchain-core>=0.2.0
+
+# FastAPI server
+fastapi>=0.110.0
+uvicorn>=0.30.0
+
+# Data
+pandas>=2.0.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# UI
+streamlit>=1.30.0
+
+# Observability
+agentops>=0.3.0
+
+# ── .env required: ────────────────────────────────────────────────
+#   OPENAI_API_KEY=sk-...           (same as D21-D23)
+#   AGENTOPS_API_KEY=...            (optional)
+#
+# ── RUN (2 terminals + browser/curl): ────────────────────────────
+#   Terminal 1: npx n8n             (Node.js required — nodejs.org)
+#               OR skip n8n and just use Streamlit
+#   Terminal 2: python crop_agent_server.py --serve
+#               OR: uvicorn crop_agent_server:app --port 8000
+#   Test:       curl -X POST http://localhost:8000/assess \
+#                    -H "Content-Type: application/json" \
+#                    -d '{"district":"Marathwada"}'
+#   Swagger:    http://localhost:8000/docs
+#   n8n:        http://localhost:5678 → import n8n_workflow.json
+#
+# ── LANGGRAPH vs prior days: ─────────────────────────────────────
+#   D21 CrewAI:    role, goal, backstory — declarative
+#   D22 AutoGen:   AssistantAgent + code execution — conversational
+#   D24 ADK A2A:   distributed network services — protocol-based
+#   D25 LangGraph: TypedDict state + explicit nodes/edges — structural
+#   The STATE MACHINE is the agent. You see exactly what flows where.
+#
+# ── REAL DATA: ───────────────────────────────────────────────────
+#   OpenMeteo (live, keyless): real rainfall + temperature
+#   NDVI (bundled synthetic, real MODIS range): ndvi_india_2024.csv
+#     → Production: pip install earthaccess + NASA Earthdata account
+#       import earthaccess; earthaccess.login(); earthaccess.search_data(...)
+#   Mandi (bundled Agmarknet-structured): mandi_prices_2024.csv
+#     → Production: https://data.gov.in/resource/current-daily-price-list
+#
+# ── n8n without Docker: ──────────────────────────────────────────
+#   Install Node.js from https://nodejs.org (LTS version)
+#   Then: npx n8n   (downloads and runs n8n locally, no Docker needed)
+#   UI at: http://localhost:5678

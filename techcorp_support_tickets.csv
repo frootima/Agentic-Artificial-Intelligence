@@ -1,0 +1,16 @@
+ticket_id,date,customer,category,priority,status,description,resolution
+TKT-001,2025-01-03,Priya Sharma,Login Issue,HIGH,Resolved,Cannot login to portal after password reset,Reset session tokens and cleared cache. Issue resolved.
+TKT-002,2025-01-04,Rahul Mehta,Billing,MEDIUM,Open,"Invoice #INV-2024-887 shows incorrect amount of Rs.45,000 instead of Rs.42,000",Under investigation with finance team.
+TKT-003,2025-01-04,Ananya Iyer,Performance,HIGH,Resolved,Dashboard loading time exceeds 30 seconds during peak hours,Optimised database queries. Load time reduced to 2.3 seconds.
+TKT-004,2025-01-05,Vikram Nair,Feature Request,LOW,Open,Need bulk export of reports in Excel format,Added to Q2 2025 product roadmap.
+TKT-005,2025-01-06,Meena Krishnan,Data Loss,CRITICAL,Resolved,30 customer records deleted accidentally during batch update,Restored from backup. Added confirmation dialog to batch delete.
+TKT-006,2025-01-07,Arjun Patel,Integration,HIGH,In Progress,Salesforce sync failing with error code 401,OAuth token expired. Renewal in progress.
+TKT-007,2025-01-08,Sunita Rao,Login Issue,MEDIUM,Resolved,SSO not working for new employees added this week,AD group membership updated. SSO working now.
+TKT-008,2025-01-09,Deepak Singh,Billing,HIGH,Resolved,Auto-renewal charged twice for annual subscription,Duplicate charge refunded within 5 working days.
+TKT-009,2025-01-10,Kavya Reddy,Performance,MEDIUM,Open,Mobile app crashes when uploading files larger than 10MB,Engineering team investigating. Workaround: use web browser.
+TKT-010,2025-01-11,Arun Kumar,Feature Request,LOW,Open,Request for dark mode in the web application,Logged for UI/UX team review in next sprint.
+TKT-011,2025-01-12,Nisha Joshi,Data Loss,HIGH,Resolved,Custom dashboard widgets disappeared after system update,Widgets restored from pre-update snapshot. Update rollback applied.
+TKT-012,2025-01-13,Rajesh Pillai,Integration,MEDIUM,Resolved,Webhook notifications not triggering for payment events,Webhook endpoint updated. All missed events replayed.
+TKT-013,2025-01-14,Pooja Desai,Login Issue,LOW,Resolved,Occasional timeout during login — not reproducible consistently,Increased session timeout from 15 to 30 minutes. Monitor for recurrence.
+TKT-014,2025-01-15,Sanjay Gupta,Billing,CRITICAL,Resolved,Entire team locked out of account due to billing system error,Emergency access restored. Billing team applied manual credit.
+TKT-015,2025-01-16,Lakshmi Nair,Performance,HIGH,In Progress,API response time degraded by 400% since last deployment,Rollback initiated. Root cause: inefficient JOIN query in v2.3.1.

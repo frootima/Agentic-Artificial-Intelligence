@@ -1,0 +1,32 @@
+{
+  "_comment": "D27 — Claude Desktop Multi-Server Config. Add this to mcpServers in your existing claude_desktop_config.json",
+  "_path": "%APPDATA%\\Packages\\Claude_pzs8sxrjxfjjc\\LocalCache\\Roaming\\Claude\\claude_desktop_config.json",
+  "_powershell_merge_command": "See README.md — use Add-Member to merge mcpServers into existing config",
+  "mcpServers": {
+    "health-mcp": {
+      "command": "python",
+      "args": ["C:\\PATH_TO\\district-ai-platform\\services\\health-mcp\\health_mcp_server.py"],
+      "env": {
+        "DATA_GOV_IN_KEY": "",
+        "AGENTOPS_API_KEY": ""
+      }
+    },
+    "agriculture-mcp": {
+      "command": "python",
+      "args": ["C:\\PATH_TO\\district-ai-platform\\services\\agriculture-mcp\\agriculture_mcp_server.py"],
+      "env": {
+        "DATA_GOV_IN_KEY": "",
+        "AGENTOPS_API_KEY": ""
+      }
+    },
+    "alerts-mcp": {
+      "command": "python",
+      "args": ["C:\\PATH_TO\\district-ai-platform\\services\\alerts-mcp\\alerts_mcp_server.py"],
+      "env": {
+        "SUPABASE_URL": "",
+        "SUPABASE_KEY": "",
+        "AGENTOPS_API_KEY": ""
+      }
+    }
+  }
+}

@@ -1,0 +1,113 @@
+═══════════════════════════════════════════════════════════════════════
+  D29 — n8n EMAIL TRIAGE AGENT — ZERO-COST SETUP GUIDE
+  Module 4 · 4.4 No-Code/Low-Code Agent Development
+═══════════════════════════════════════════════════════════════════════
+
+TOTAL COST: $0
+  • n8n:          npx (local, free, unlimited)
+  • LLM:          Google Gemini Flash free tier (1500 req/day, no card)
+  • Email source: mock emails in Google Sheets (no Gmail OAuth)
+  • Logging:      Google Sheets (free)
+
+───────────────────────────────────────────────────────────────────────
+STEP 1 — START n8n LOCALLY (2 minutes)
+───────────────────────────────────────────────────────────────────────
+Open a terminal and run:
+
+    npx n8n
+
+First run downloads n8n (~1 min). Then it prints:
+    Editor is now accessible via: http://localhost:5678
+
+Open that URL in your browser. Create a local owner account
+(this is local only — no data leaves your machine, no payment).
+
+TIP: Keep this terminal open. n8n runs as long as it's open.
+     To stop: Ctrl+C. To restart: npx n8n again.
+
+───────────────────────────────────────────────────────────────────────
+STEP 2 — GET A FREE GEMINI API KEY (2 minutes)
+───────────────────────────────────────────────────────────────────────
+1. Go to: https://aistudio.google.com/apikey
+2. Sign in with any Google account
+3. Click "Create API key"
+4. Copy the key (starts with "AIza...")
+
+NO credit card required. Free tier: 1500 requests/day, 15/minute.
+That's enough for the entire class exercise many times over.
+
+BACKUP OPTION — Groq (also free, faster):
+1. Go to: https://console.groq.com/keys
+2. Create key
+3. In n8n, use the "Groq Chat Model" node instead of Gemini
+   Model: llama-3.3-70b-versatile
+
+───────────────────────────────────────────────────────────────────────
+STEP 3 — CREATE THE GOOGLE SHEET (3 minutes)
+───────────────────────────────────────────────────────────────────────
+1. Go to https://sheets.google.com → create a new blank sheet
+2. Name the file: "n8n_email_triage"
+3. Rename the first tab (bottom-left) to exactly: mock_inbox
+4. File → Import → Upload → select mock_inbox.csv → "Replace current sheet"
+   (This fills mock_inbox with the 15 test emails.)
+5. Create a SECOND tab, name it exactly: triage_log
+   In row 1 of triage_log, add these headers (one per column):
+       email_id | from | subject | category | priority | status | draft_reply
+6. Copy the Sheet ID from the URL:
+   https://docs.google.com/spreadsheets/d/THIS_LONG_ID_HERE/edit
+                                          ^^^^^^^^^^^^^^^^^
+   Save that ID — you'll paste it into n8n.
+
+───────────────────────────────────────────────────────────────────────
+STEP 4 — IMPORT THE WORKFLOW (1 minute)
+───────────────────────────────────────────────────────────────────────
+1. In n8n: top-right menu (⋮) → "Import from File..."
+2. Select: n8n_email_triage_workflow.json
+3. The workflow appears with 9 connected nodes.
+
+───────────────────────────────────────────────────────────────────────
+STEP 5 — CONNECT CREDENTIALS (5 minutes)
+───────────────────────────────────────────────────────────────────────
+GOOGLE SHEETS credential:
+1. Click the "Read Inbox (Google Sheets)" node
+2. Under "Credential to connect with" → "Create new credential"
+3. Choose "Sign in with Google" (OAuth) — approve the consent screen
+4. Back in the node: paste your Sheet ID into "Document ID"
+5. Do the SAME for the "Log to Sheet" node (same Sheet ID, tab=triage_log)
+
+GEMINI credential:
+1. Click the "Classify Email (AI)" node
+2. "Create new credential" → paste your Gemini API key (AIza...)
+3. The same credential auto-fills for "Generate Draft Reply (AI)"
+
+───────────────────────────────────────────────────────────────────────
+STEP 6 — RUN IT
+───────────────────────────────────────────────────────────────────────
+1. Click "Execute Workflow" (bottom center)
+2. Watch each node light up green as data flows through:
+   Read Inbox → Classify → Parse → IF → Generate/Skip → Log
+3. Open your triage_log sheet — 15 rows appear, each with:
+   category, priority, status, and an AI-drafted reply.
+
+DONE. You just built an agentic email triage system with zero code
+and zero cost.
+
+───────────────────────────────────────────────────────────────────────
+OPTIONAL ADVANCED — REAL GMAIL (homework)
+───────────────────────────────────────────────────────────────────────
+To use a real inbox instead of mock data:
+1. Delete the "Read Inbox (Google Sheets)" node
+2. Add a "Gmail Trigger" node (or "Gmail" node → "Get Many messages")
+3. Create a Gmail OAuth credential (same Google sign-in flow)
+4. Connect it to "Classify Email (AI)"
+5. The rest of the workflow works unchanged.
+
+CAUTION: real inboxes contain private data. Use a test Gmail account,
+not your personal one, for the class exercise.
+
+───────────────────────────────────────────────────────────────────────
+COST CONFIRMATION
+───────────────────────────────────────────────────────────────────────
+Full class run = 15 emails × (1 classify + ~10 replies) ≈ 25 LLM calls
+Gemini free tier daily limit: 1500 calls
+You could run this workflow 60 times a day and still pay nothing.

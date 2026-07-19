@@ -1,0 +1,88 @@
+# ============================================================
+#  ADVANCED RAG SYSTEM - COMPLETE REQUIREMENTS
+#  Python 3.11 or 3.12 ONLY (not 3.13/3.14)
+#  Install: pip install -r requirements_advanced_rag.txt
+# ============================================================
+
+# ---- LangChain Core Stack ----
+langchain>=0.3.0,<0.4.0
+langchain-core>=0.3.0,<0.4.0
+langchain-openai>=0.2.0,<0.3.0
+langchain-community>=0.3.0,<0.4.0
+langchain-text-splitters>=0.3.0,<0.4.0
+langchain-experimental>=0.3.0,<0.4.0
+
+# ---- LLM + Embeddings ----
+openai>=1.30.0,<2.0.0
+
+# ---- Vector Database ----
+chromadb>=0.5.0,<1.0.0
+
+# ---- Local Embeddings (Parent-Child fallback) ----
+sentence-transformers>=3.0.0,<4.0.0
+
+# ---- Tokenizer ----
+tiktoken>=0.7.0,<1.0.0
+
+# ---- Data / Config ----
+python-dotenv>=1.0.0,<2.0.0
+pydantic>=2.0.0,<3.0.0
+numpy>=1.26.0,<3.0.0
+pandas>=2.0.0,<3.0.0
+
+# ---- Web Loaders (real-time content) ----
+requests>=2.31.0,<3.0.0
+beautifulsoup4>=4.12.0,<5.0.0      # WebBaseLoader HTML parsing
+lxml>=5.0.0,<6.0.0                 # faster HTML parsing for WebBaseLoader
+wikipedia-api>=0.6.0,<1.0.0        # Wikipedia live fetch
+
+# ---- PDF (if ingesting PDF docs) ----
+pypdf>=4.0.0,<5.0.0
+
+# ---- ReRanking (TECHNIQUE 6 - optional, needs COHERE_API_KEY) ----
+langchain-cohere>=0.3.0,<0.4.0
+cohere>=5.0.0,<6.0.0
+
+# ---- UI ----
+streamlit>=1.30.0,<2.0.0
+
+# ============================================================
+#  EVALUATION FRAMEWORKS
+# ============================================================
+
+# ---- RAGAS (faithfulness, context_precision, answer_relevancy, answer_correctness) ----
+ragas>=0.1.0,<0.2.0
+datasets>=2.14.0,<3.0.0
+
+# ---- DeepEval (Hallucination, AnswerRelevancy, ContextualRecall, GEval) ----
+deepeval>=1.0.0,<2.0.0
+
+# ============================================================
+#  OBSERVABILITY & MONITORING
+# ============================================================
+
+# ---- LangSmith (cloud tracing - needs free LANGCHAIN_API_KEY) ----
+langsmith>=0.1.0,<0.2.0
+
+# ---- Phoenix / Arize (local open-source observability dashboard) ----
+arize-phoenix>=4.0.0,<6.0.0
+openinference-instrumentation-langchain>=0.1.0
+opentelemetry-sdk>=1.20.0
+opentelemetry-exporter-otlp>=1.20.0
+
+# ============================================================
+#  OPTIONAL: Tavily real search engine (needs TAVILY_API_KEY)
+# ============================================================
+# tavily-python>=0.3.0              # uncomment if using Tavily search
+# langchain-tavily>=0.1.0           # uncomment if using Tavily search
+
+# ============================================================
+#  ENVIRONMENT VARIABLES NEEDED (.env file)
+# ============================================================
+#  OPENAI_API_KEY=sk-...            (required)
+#  COHERE_API_KEY=...               (optional - ReRanking, free tier)
+#  LANGCHAIN_API_KEY=...            (optional - LangSmith, free tier)
+#  LANGCHAIN_TRACING_V2=true        (optional - enables LangSmith)
+#  LANGCHAIN_PROJECT=advanced-rag   (optional - LangSmith project name)
+#  TAVILY_API_KEY=...               (optional - real web search)
+# ============================================================

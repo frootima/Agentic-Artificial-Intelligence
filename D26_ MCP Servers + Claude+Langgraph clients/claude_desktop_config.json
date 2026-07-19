@@ -1,0 +1,24 @@
+{
+  "_comment": "D26 — Claude Desktop MCP Configuration",
+  "_instructions": [
+    "1. Find your Claude Desktop config file:",
+    "   Windows: %APPDATA%\\Claude\\claude_desktop_config.json",
+    "   Mac:     ~/Library/Application Support/Claude/claude_desktop_config.json",
+    "2. Add the 'india-public-data' block inside mcpServers",
+    "3. Update the path to point to your india_mcp_server.py",
+    "4. Restart Claude Desktop",
+    "5. Open a new chat — you'll see the tools hammer icon appear",
+    "6. Ask: 'What is the food security risk in Marathwada?'"
+  ],
+  "mcpServers": {
+    "india-public-data": {
+      "command": "python",
+      "args": [
+        "C:\\Users\\sowmy\\OneDrive\\Desktop\\Machine Learning\\Agentic AI Engineering with Gen AI Foundactions\\Classes\\D26_india_mcp_server\\india_mcp_server.py"
+      ],
+      "env": {
+        "OPENAI_API_KEY": "sk-..."
+      }
+    }
+  }
+}

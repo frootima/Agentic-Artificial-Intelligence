@@ -1,0 +1,65 @@
+# D26 India MCP Server — Deep Build Requirements
+# pip install -r requirements_d26.txt
+
+# MCP SDK — v1.x stable (do NOT install v2 alpha)
+mcp[cli]>=1.9.0,<2.0.0
+
+# Core
+requests>=2.31.0
+pandas>=2.0.0
+python-dotenv>=1.0.0
+
+# Database — OPTIONAL tiers
+supabase>=2.0.0         # Cloud Postgres — pip install supabase
+psycopg2-binary>=2.9.0  # Local PostgreSQL — pip install psycopg2-binary
+
+# NASA Earthdata — BONUS (needs free account at urs.earthdata.nasa.gov)
+# earthaccess>=0.9.0    # uncomment: pip install earthaccess
+
+# LangGraph MCP client
+langchain-mcp-adapters>=0.1.0
+langgraph>=0.2.0
+langchain-openai>=0.1.0
+
+# UI
+streamlit>=1.30.0
+
+# ── MINIMUM to run (zero accounts needed): ─────────────────────────
+#   pip install "mcp[cli]>=1.9.0,<2.0.0" requests pandas python-dotenv
+#   SQLite + OpenFDA + OpenMeteo work immediately with NO keys/accounts
+#
+# ── TWO-LAYER TOOL PATTERN: ─────────────────────────────────────────
+#   Every tool tries LIVE API first → falls back to SQLite if unavailable
+#   This means the server NEVER fails — it always returns useful data
+#
+# ── API KEYS (all free): ────────────────────────────────────────────
+#   DATA_GOV_IN_KEY  → data.gov.in → Register → My Account → API Key
+#   SUPABASE_URL     → supabase.com → New Project → Settings → API
+#   SUPABASE_KEY     → supabase.com → Settings → API → anon/public key
+#   NASA_EARTHDATA_USER → urs.earthdata.nasa.gov (for real MODIS NDVI)
+#   NASA_EARTHDATA_PASS → same registration
+#
+# ── DATABASE CONNECTIONS: ───────────────────────────────────────────
+#   SQLite:     built-in, zero setup, DB at data/india_public_data.db
+#   Supabase:   cloud Postgres, real-time, free tier → pip install supabase
+#   PostgreSQL: local, DATABASE_URL=postgresql://user:pass@host:5432/db
+#
+# ── RUN OPTIONS: ────────────────────────────────────────────────────
+#   Claude Desktop (stdio):
+#     python india_mcp_server.py
+#
+#   MCP Inspector (test all tools visually):
+#     npx @modelcontextprotocol/inspector python india_mcp_server.py
+#     Open http://localhost:5173
+#
+#   HTTP for LangGraph / AutoGen / n8n:
+#     python india_mcp_server.py --transport http --port 6278
+#     MCP endpoint: http://localhost:6278/mcp (JSON-RPC 2.0)
+#
+#   n8n integration:
+#     npx n8n → import n8n_mcp_workflow.json → activate
+#     (Requires MCP server running on HTTP --port 6278)
+#
+#   LangGraph client:
+#     python mcp_langgraph_client.py
+#     (Requires MCP server running on HTTP --port 6278)

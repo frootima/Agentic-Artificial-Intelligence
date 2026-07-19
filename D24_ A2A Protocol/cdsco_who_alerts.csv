@@ -1,0 +1,421 @@
+alert_id,drug_name,drug_class,dosage_form,manufacturer,batch_number,defect,severity,state_detected,alert_date,who_flagged,source,action
+CDSCO-2024-0001,Cough Syrup (DEG-risk),antitussive,oral liquid,Maiden Pharmaceuticals,B3286F,Failed assay,MODERATE,Uttar Pradesh,2024-08-16,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0002,Cough Syrup (DEG-risk),antitussive,oral liquid,Apex Drugs Ltd,B1488A,Spurious - no active ingredient,CRITICAL,Gujarat,2024-02-02,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0003,Azithromycin 500mg,antibiotic,tablet,Pharma Impex,B4611D,Ethylene glycol contamination,CRITICAL,Madhya Pradesh,2025-03-05,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0004,Paracetamol IP 500mg,antipyretic,oral tablet,Digital Vision,B5552B,Spurious - no active ingredient,CRITICAL,Gujarat,2024-12-14,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0005,Cough Syrup (DEG-risk),antitussive,oral liquid,Globion India,B5333A,Failed dissolution test,MODERATE,West Bengal,2024-12-18,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0006,Dextromethorphan Syrup,antitussive,oral liquid,Marion Biotech,B6925E,Ethylene glycol contamination,CRITICAL,Gujarat,2024-10-27,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0007,Paracetamol IP 500mg,antipyretic,oral tablet,Universal Pharma,B4814A,Microbial contamination,MODERATE,Telangana,2024-03-22,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0008,Cefixime 200mg,antibiotic,tablet,Digital Vision,B5374F,Incorrect labelling,MODERATE,Uttar Pradesh,2024-08-02,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0009,Pantoprazole 40mg,PPI,tablet,Digital Vision,B4598F,Failed disintegration,LOW,Tamil Nadu,2024-10-03,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0010,Pantoprazole 40mg,PPI,tablet,Maiden Pharmaceuticals,B2084B,Incorrect labelling,LOW,Madhya Pradesh,2024-10-01,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0011,Telmisartan 40mg,antihypertensive,tablet,Globion India,B3287B,Failed disintegration,MODERATE,Punjab,2024-09-28,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0012,Dextromethorphan Syrup,antitussive,oral liquid,Apex Drugs Ltd,B4593B,Spurious - no active ingredient,CRITICAL,Punjab,2025-01-05,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0013,Cough Syrup (DEG-risk),antitussive,oral liquid,Digital Vision,B7304D,Sub-potent active ingredient,LOW,Madhya Pradesh,2024-03-06,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0014,Azithromycin 500mg,antibiotic,tablet,Maiden Pharmaceuticals,B2827C,Failed dissolution test,MODERATE,Telangana,2024-12-14,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0015,Metformin 500mg,antidiabetic,tablet,Shadow Formulations,B9317E,Sub-potent active ingredient,HIGH,Gujarat,2024-11-01,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0016,Azithromycin 500mg,antibiotic,tablet,Shadow Formulations,B9005A,Diethylene glycol contamination,CRITICAL,Uttar Pradesh,2024-11-27,YES,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0017,Metformin 500mg,antidiabetic,tablet,Pharma Impex,B2290A,Diethylene glycol contamination,CRITICAL,West Bengal,2024-09-03,YES,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0018,Azithromycin 500mg,antibiotic,tablet,Digital Vision,B5342E,Sub-potent active ingredient,LOW,Madhya Pradesh,2024-06-18,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0019,Azithromycin 500mg,antibiotic,tablet,Trust Remedies,B7118D,Microbial contamination,MODERATE,Punjab,2025-02-12,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0020,Cough Syrup (DEG-risk),antitussive,oral liquid,Synesis Medical,B4608A,Diethylene glycol contamination,CRITICAL,Uttar Pradesh,2024-08-23,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0021,Paracetamol IP 500mg,antipyretic,oral tablet,Pharma Impex,B2160E,Failed dissolution test,HIGH,Gujarat,2024-12-04,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0022,Azithromycin 500mg,antibiotic,tablet,Digital Vision,B8749D,Particulate matter found,LOW,Gujarat,2024-09-05,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0023,Cefixime 200mg,antibiotic,tablet,Globion India,B1887F,Spurious - no active ingredient,CRITICAL,Uttar Pradesh,2025-04-23,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0024,Cough Syrup (DEG-risk),antitussive,oral liquid,Pharma Impex,B3296D,Microbial contamination,MODERATE,Himachal Pradesh,2025-04-04,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0025,Cough Syrup (DEG-risk),antitussive,oral liquid,Aishwarya Healthcare,B1828F,Ethylene glycol contamination,CRITICAL,Punjab,2024-04-10,YES,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0026,Cough Syrup (DEG-risk),antitussive,oral liquid,Pharma Impex,B8886B,Sub-potent active ingredient,LOW,Telangana,2025-05-12,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0027,Paracetamol IP 500mg,antipyretic,oral tablet,Globion India,B7930F,Failed assay,LOW,Punjab,2024-10-19,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0028,Pantoprazole 40mg,PPI,tablet,Riemann Labs,B6138A,Microbial contamination,HIGH,Haryana,2024-03-03,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0029,Azithromycin 500mg,antibiotic,tablet,Digital Vision,B2312B,Diethylene glycol contamination,CRITICAL,Uttar Pradesh,2025-06-04,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0030,Pantoprazole 40mg,PPI,tablet,Globion India,B2343D,Failed dissolution test,MODERATE,Madhya Pradesh,2024-02-10,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0031,Metformin 500mg,antidiabetic,tablet,Pharma Impex,B7484B,Incorrect labelling,MODERATE,Maharashtra,2024-09-28,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0032,Cough Syrup (DEG-risk),antitussive,oral liquid,Maiden Pharmaceuticals,B9808B,Failed disintegration,HIGH,Punjab,2024-03-16,NO,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0033,Cough Syrup (DEG-risk),antitussive,oral liquid,Pharma Impex,B8179E,Incorrect labelling,MODERATE,Maharashtra,2024-06-10,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0034,Azithromycin 500mg,antibiotic,tablet,Maiden Pharmaceuticals,B2697B,Ethylene glycol contamination,CRITICAL,Maharashtra,2024-11-02,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0035,Cough Syrup (DEG-risk),antitussive,oral liquid,Trust Remedies,B5462C,Ethylene glycol contamination,CRITICAL,Madhya Pradesh,2024-06-08,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0036,Cefixime 200mg,antibiotic,tablet,Pharma Impex,B1832A,Failed assay,LOW,Telangana,2024-09-14,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0037,Cefixime 200mg,antibiotic,tablet,Digital Vision,B8007E,Failed assay,MODERATE,Haryana,2025-03-28,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0038,Amoxicillin 250mg,antibiotic,capsule,Shadow Formulations,B3426D,Diethylene glycol contamination,CRITICAL,Himachal Pradesh,2025-01-13,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0039,Cefixime 200mg,antibiotic,tablet,Maiden Pharmaceuticals,B2684C,Incorrect labelling,MODERATE,Punjab,2024-09-12,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0040,Vitamin B-Complex,supplement,oral liquid,Trust Remedies,B3900D,Sub-potent active ingredient,MODERATE,Haryana,2024-06-15,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0041,Dextromethorphan Syrup,antitussive,oral liquid,Universal Pharma,B2771D,Microbial contamination,MODERATE,Haryana,2024-06-12,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0042,Telmisartan 40mg,antihypertensive,tablet,Synesis Medical,B1387F,Failed assay,MODERATE,Gujarat,2024-08-16,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0043,Cough Syrup (DEG-risk),antitussive,oral liquid,Riemann Labs,B1452A,Incorrect labelling,LOW,Maharashtra,2024-12-05,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0044,Metformin 500mg,antidiabetic,tablet,Maiden Pharmaceuticals,B6139D,Failed dissolution test,LOW,Madhya Pradesh,2024-12-19,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0045,Vitamin B-Complex,supplement,oral liquid,Pharma Impex,B1027E,Failed assay,HIGH,Punjab,2025-03-22,NO,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0046,Pantoprazole 40mg,PPI,tablet,Synesis Medical,B6409E,Spurious - no active ingredient,CRITICAL,Tamil Nadu,2024-03-12,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0047,Metformin 500mg,antidiabetic,tablet,Shadow Formulations,B7592F,Failed assay,LOW,Maharashtra,2024-11-30,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0048,Dextromethorphan Syrup,antitussive,oral liquid,Universal Pharma,B9977A,Sub-potent active ingredient,MODERATE,Maharashtra,2025-02-19,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0049,Vitamin B-Complex,supplement,oral liquid,Apex Drugs Ltd,B8244F,Incorrect labelling,LOW,Gujarat,2025-03-28,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0050,Amoxicillin 250mg,antibiotic,capsule,Universal Pharma,B6491A,Failed dissolution test,MODERATE,Gujarat,2025-06-11,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0051,Pantoprazole 40mg,PPI,tablet,Digital Vision,B5011D,Diethylene glycol contamination,CRITICAL,Madhya Pradesh,2024-02-17,YES,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0052,Cough Syrup (DEG-risk),antitussive,oral liquid,Aishwarya Healthcare,B7291D,Spurious - no active ingredient,CRITICAL,Telangana,2024-07-18,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0053,Paracetamol IP 500mg,antipyretic,oral tablet,Marion Biotech,B3881F,Spurious - no active ingredient,CRITICAL,Punjab,2024-08-12,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0054,Cough Syrup (DEG-risk),antitussive,oral liquid,Aishwarya Healthcare,B8251E,Sub-potent active ingredient,LOW,Punjab,2024-11-20,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0055,Telmisartan 40mg,antihypertensive,tablet,Digital Vision,B5050F,Failed disintegration,LOW,Maharashtra,2024-09-22,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0056,Pantoprazole 40mg,PPI,tablet,Riemann Labs,B4841C,Failed disintegration,HIGH,Tamil Nadu,2024-10-19,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0057,Amoxicillin 250mg,antibiotic,capsule,Digital Vision,B4505A,Microbial contamination,LOW,Telangana,2024-06-05,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0058,Dextromethorphan Syrup,antitussive,oral liquid,Maiden Pharmaceuticals,B1320E,Microbial contamination,LOW,Telangana,2025-02-02,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0059,Metformin 500mg,antidiabetic,tablet,Globion India,B8999B,Spurious - no active ingredient,CRITICAL,Maharashtra,2024-08-13,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0060,Cefixime 200mg,antibiotic,tablet,Universal Pharma,B8657B,Spurious - no active ingredient,CRITICAL,Madhya Pradesh,2024-06-18,NO,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0061,Vitamin B-Complex,supplement,oral liquid,Apex Drugs Ltd,B8022B,Diethylene glycol contamination,CRITICAL,West Bengal,2024-03-26,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0062,Metformin 500mg,antidiabetic,tablet,Globion India,B6355C,Incorrect labelling,MODERATE,Telangana,2025-04-10,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0063,Dextromethorphan Syrup,antitussive,oral liquid,Riemann Labs,B9837A,Failed dissolution test,LOW,Tamil Nadu,2024-01-20,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0064,Paracetamol IP 500mg,antipyretic,oral tablet,Maiden Pharmaceuticals,B3496B,Microbial contamination,MODERATE,Himachal Pradesh,2024-01-21,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0065,Pantoprazole 40mg,PPI,tablet,Aishwarya Healthcare,B2876B,Failed assay,MODERATE,Maharashtra,2024-06-20,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0066,Metformin 500mg,antidiabetic,tablet,Apex Drugs Ltd,B4249A,Spurious - no active ingredient,CRITICAL,Madhya Pradesh,2025-02-10,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0067,Cough Syrup (DEG-risk),antitussive,oral liquid,Trust Remedies,B6688E,Failed assay,HIGH,Telangana,2024-02-12,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0068,Cefixime 200mg,antibiotic,tablet,Maiden Pharmaceuticals,B2729D,Spurious - no active ingredient,CRITICAL,Tamil Nadu,2025-05-16,NO,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0069,Amoxicillin 250mg,antibiotic,capsule,Globion India,B8616D,Sub-potent active ingredient,MODERATE,Madhya Pradesh,2025-05-10,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0070,Cough Syrup (DEG-risk),antitussive,oral liquid,Riemann Labs,B7209C,Failed disintegration,MODERATE,Haryana,2025-04-20,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0071,Telmisartan 40mg,antihypertensive,tablet,Pharma Impex,B5581E,Incorrect labelling,MODERATE,Maharashtra,2024-12-14,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0072,Pantoprazole 40mg,PPI,tablet,Marion Biotech,B4937F,Microbial contamination,LOW,West Bengal,2025-05-15,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0073,Paracetamol IP 500mg,antipyretic,oral tablet,Marion Biotech,B4986C,Failed assay,MODERATE,Madhya Pradesh,2025-02-18,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0074,Cefixime 200mg,antibiotic,tablet,Globion India,B6764F,Ethylene glycol contamination,CRITICAL,West Bengal,2024-12-04,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0075,Metformin 500mg,antidiabetic,tablet,Pharma Impex,B2958F,Failed dissolution test,MODERATE,Punjab,2024-11-19,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0076,Pantoprazole 40mg,PPI,tablet,Pharma Impex,B5636A,Failed disintegration,MODERATE,Gujarat,2025-06-21,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0077,Metformin 500mg,antidiabetic,tablet,Maiden Pharmaceuticals,B5494A,Ethylene glycol contamination,CRITICAL,Haryana,2024-05-09,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0078,Amoxicillin 250mg,antibiotic,capsule,Universal Pharma,B5658D,Failed disintegration,HIGH,West Bengal,2024-01-13,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0079,Paracetamol IP 500mg,antipyretic,oral tablet,Riemann Labs,B7565D,Failed disintegration,HIGH,Uttar Pradesh,2024-03-07,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0080,Amoxicillin 250mg,antibiotic,capsule,Digital Vision,B5066A,Particulate matter found,MODERATE,Punjab,2024-03-28,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0081,Vitamin B-Complex,supplement,oral liquid,Pharma Impex,B8381D,Ethylene glycol contamination,CRITICAL,Maharashtra,2025-01-24,YES,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0082,Dextromethorphan Syrup,antitussive,oral liquid,Riemann Labs,B4404F,Particulate matter found,HIGH,Gujarat,2024-04-11,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0083,Pantoprazole 40mg,PPI,tablet,Digital Vision,B3564A,Ethylene glycol contamination,CRITICAL,Telangana,2024-03-17,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0084,Vitamin B-Complex,supplement,oral liquid,Aishwarya Healthcare,B5720F,Failed assay,HIGH,Maharashtra,2024-08-25,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0085,Pantoprazole 40mg,PPI,tablet,Riemann Labs,B2880E,Particulate matter found,MODERATE,Gujarat,2025-03-11,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0086,Amoxicillin 250mg,antibiotic,capsule,Marion Biotech,B6039E,Diethylene glycol contamination,CRITICAL,Madhya Pradesh,2024-06-18,YES,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0087,Telmisartan 40mg,antihypertensive,tablet,Marion Biotech,B5460E,Failed disintegration,MODERATE,Punjab,2025-02-16,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0088,Paracetamol IP 500mg,antipyretic,oral tablet,Globion India,B2496B,Incorrect labelling,MODERATE,Madhya Pradesh,2024-01-27,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0089,Metformin 500mg,antidiabetic,tablet,Apex Drugs Ltd,B8708E,Diethylene glycol contamination,CRITICAL,West Bengal,2024-06-28,YES,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0090,Amoxicillin 250mg,antibiotic,capsule,Apex Drugs Ltd,B2494D,Spurious - no active ingredient,CRITICAL,Tamil Nadu,2025-05-18,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0091,Cough Syrup (DEG-risk),antitussive,oral liquid,Digital Vision,B5722F,Incorrect labelling,LOW,Telangana,2025-05-22,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0092,Telmisartan 40mg,antihypertensive,tablet,Marion Biotech,B2899D,Incorrect labelling,MODERATE,Punjab,2024-11-27,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0093,Azithromycin 500mg,antibiotic,tablet,Aishwarya Healthcare,B4073E,Spurious - no active ingredient,CRITICAL,Tamil Nadu,2024-02-25,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0094,Telmisartan 40mg,antihypertensive,tablet,Maiden Pharmaceuticals,B5719D,Microbial contamination,MODERATE,West Bengal,2024-05-14,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0095,Vitamin B-Complex,supplement,oral liquid,Pharma Impex,B7684A,Sub-potent active ingredient,MODERATE,Gujarat,2024-01-15,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0096,Telmisartan 40mg,antihypertensive,tablet,Marion Biotech,B9337F,Sub-potent active ingredient,LOW,Maharashtra,2024-10-25,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0097,Telmisartan 40mg,antihypertensive,tablet,Pharma Impex,B4122E,Failed disintegration,MODERATE,Punjab,2025-01-27,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0098,Cough Syrup (DEG-risk),antitussive,oral liquid,Riemann Labs,B9318C,Spurious - no active ingredient,CRITICAL,Haryana,2024-12-14,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0099,Vitamin B-Complex,supplement,oral liquid,Apex Drugs Ltd,B9824D,Failed disintegration,MODERATE,Tamil Nadu,2025-04-02,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0100,Dextromethorphan Syrup,antitussive,oral liquid,Aishwarya Healthcare,B7274B,Incorrect labelling,MODERATE,Telangana,2024-09-01,YES,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0101,Dextromethorphan Syrup,antitussive,oral liquid,Globion India,B3068E,Sub-potent active ingredient,LOW,Madhya Pradesh,2024-02-07,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0102,Telmisartan 40mg,antihypertensive,tablet,Marion Biotech,B1251F,Ethylene glycol contamination,CRITICAL,Himachal Pradesh,2025-04-12,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0103,Amoxicillin 250mg,antibiotic,capsule,Marion Biotech,B7512F,Failed disintegration,MODERATE,Uttar Pradesh,2024-12-12,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0104,Azithromycin 500mg,antibiotic,tablet,Globion India,B2121B,Incorrect labelling,LOW,Maharashtra,2024-02-06,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0105,Dextromethorphan Syrup,antitussive,oral liquid,Marion Biotech,B5906A,Failed dissolution test,LOW,Haryana,2024-06-19,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0106,Cefixime 200mg,antibiotic,tablet,Synesis Medical,B5000E,Spurious - no active ingredient,CRITICAL,Telangana,2024-05-29,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0107,Amoxicillin 250mg,antibiotic,capsule,Digital Vision,B9153E,Failed dissolution test,LOW,Himachal Pradesh,2024-09-03,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0108,Telmisartan 40mg,antihypertensive,tablet,Riemann Labs,B5712F,Diethylene glycol contamination,CRITICAL,Punjab,2025-04-21,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0109,Telmisartan 40mg,antihypertensive,tablet,Synesis Medical,B5097D,Particulate matter found,MODERATE,Maharashtra,2025-03-10,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0110,Telmisartan 40mg,antihypertensive,tablet,Marion Biotech,B5847F,Microbial contamination,LOW,Maharashtra,2025-01-02,YES,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0111,Dextromethorphan Syrup,antitussive,oral liquid,Riemann Labs,B9138C,Diethylene glycol contamination,CRITICAL,Gujarat,2024-02-20,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0112,Cefixime 200mg,antibiotic,tablet,Pharma Impex,B2591F,Microbial contamination,MODERATE,Haryana,2024-05-20,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0113,Vitamin B-Complex,supplement,oral liquid,Synesis Medical,B6352F,Sub-potent active ingredient,HIGH,Telangana,2024-10-29,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0114,Azithromycin 500mg,antibiotic,tablet,Synesis Medical,B5465B,Ethylene glycol contamination,CRITICAL,Maharashtra,2025-05-28,YES,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0115,Telmisartan 40mg,antihypertensive,tablet,Riemann Labs,B2233B,Incorrect labelling,HIGH,Gujarat,2025-04-24,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0116,Dextromethorphan Syrup,antitussive,oral liquid,Shadow Formulations,B1228C,Incorrect labelling,HIGH,Punjab,2025-02-08,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0117,Metformin 500mg,antidiabetic,tablet,Apex Drugs Ltd,B2775F,Spurious - no active ingredient,CRITICAL,Gujarat,2025-01-15,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0118,Azithromycin 500mg,antibiotic,tablet,Synesis Medical,B8606F,Particulate matter found,MODERATE,Maharashtra,2024-03-05,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0119,Paracetamol IP 500mg,antipyretic,oral tablet,Maiden Pharmaceuticals,B2592B,Failed assay,LOW,Punjab,2024-04-28,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0120,Azithromycin 500mg,antibiotic,tablet,Globion India,B2622D,Particulate matter found,MODERATE,Madhya Pradesh,2025-02-28,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0121,Paracetamol IP 500mg,antipyretic,oral tablet,Trust Remedies,B8285B,Incorrect labelling,MODERATE,Tamil Nadu,2025-03-30,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0122,Azithromycin 500mg,antibiotic,tablet,Universal Pharma,B5520B,Incorrect labelling,HIGH,Uttar Pradesh,2025-02-11,NO,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0123,Cough Syrup (DEG-risk),antitussive,oral liquid,Universal Pharma,B6464B,Microbial contamination,HIGH,Himachal Pradesh,2024-02-21,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0124,Azithromycin 500mg,antibiotic,tablet,Pharma Impex,B6383B,Particulate matter found,MODERATE,Madhya Pradesh,2024-08-26,YES,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0125,Amoxicillin 250mg,antibiotic,capsule,Digital Vision,B3858A,Ethylene glycol contamination,CRITICAL,Haryana,2024-09-13,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0126,Cefixime 200mg,antibiotic,tablet,Pharma Impex,B3854C,Particulate matter found,MODERATE,Haryana,2024-01-17,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0127,Cough Syrup (DEG-risk),antitussive,oral liquid,Trust Remedies,B6931E,Failed dissolution test,LOW,Madhya Pradesh,2025-04-04,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0128,Vitamin B-Complex,supplement,oral liquid,Maiden Pharmaceuticals,B8504F,Ethylene glycol contamination,CRITICAL,Haryana,2024-11-04,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0129,Telmisartan 40mg,antihypertensive,tablet,Globion India,B9032F,Spurious - no active ingredient,CRITICAL,West Bengal,2024-04-20,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0130,Vitamin B-Complex,supplement,oral liquid,Digital Vision,B9984F,Failed dissolution test,MODERATE,Tamil Nadu,2024-10-08,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0131,Metformin 500mg,antidiabetic,tablet,Aishwarya Healthcare,B2624F,Ethylene glycol contamination,CRITICAL,Uttar Pradesh,2025-03-16,YES,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0132,Azithromycin 500mg,antibiotic,tablet,Trust Remedies,B4743D,Microbial contamination,LOW,Tamil Nadu,2025-04-07,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0133,Cough Syrup (DEG-risk),antitussive,oral liquid,Synesis Medical,B5176C,Spurious - no active ingredient,CRITICAL,Himachal Pradesh,2024-11-16,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0134,Cough Syrup (DEG-risk),antitussive,oral liquid,Marion Biotech,B7105B,Failed dissolution test,LOW,Punjab,2024-04-08,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0135,Azithromycin 500mg,antibiotic,tablet,Synesis Medical,B7929F,Failed dissolution test,LOW,Haryana,2024-12-28,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0136,Cefixime 200mg,antibiotic,tablet,Marion Biotech,B8900B,Particulate matter found,MODERATE,Uttar Pradesh,2024-06-07,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0137,Cough Syrup (DEG-risk),antitussive,oral liquid,Riemann Labs,B1430E,Particulate matter found,MODERATE,Maharashtra,2025-03-15,YES,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0138,Metformin 500mg,antidiabetic,tablet,Synesis Medical,B3347E,Incorrect labelling,HIGH,Telangana,2024-07-04,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0139,Paracetamol IP 500mg,antipyretic,oral tablet,Marion Biotech,B7163D,Ethylene glycol contamination,CRITICAL,West Bengal,2024-08-08,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0140,Cefixime 200mg,antibiotic,tablet,Riemann Labs,B3549B,Incorrect labelling,HIGH,Madhya Pradesh,2024-02-23,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0141,Telmisartan 40mg,antihypertensive,tablet,Universal Pharma,B8242D,Spurious - no active ingredient,CRITICAL,Maharashtra,2025-05-12,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0142,Cefixime 200mg,antibiotic,tablet,Globion India,B9633F,Failed dissolution test,MODERATE,Maharashtra,2025-05-13,YES,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0143,Vitamin B-Complex,supplement,oral liquid,Maiden Pharmaceuticals,B5938B,Diethylene glycol contamination,CRITICAL,Himachal Pradesh,2024-07-28,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0144,Metformin 500mg,antidiabetic,tablet,Synesis Medical,B8055B,Failed dissolution test,HIGH,Himachal Pradesh,2025-05-24,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0145,Azithromycin 500mg,antibiotic,tablet,Shadow Formulations,B1693D,Incorrect labelling,HIGH,Haryana,2025-02-10,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0146,Cefixime 200mg,antibiotic,tablet,Apex Drugs Ltd,B7843C,Spurious - no active ingredient,CRITICAL,Uttar Pradesh,2025-02-18,NO,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0147,Amoxicillin 250mg,antibiotic,capsule,Apex Drugs Ltd,B8155A,Failed disintegration,MODERATE,Gujarat,2024-03-31,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0148,Cough Syrup (DEG-risk),antitussive,oral liquid,Globion India,B6456B,Failed assay,MODERATE,Uttar Pradesh,2024-08-14,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0149,Azithromycin 500mg,antibiotic,tablet,Pharma Impex,B4871A,Incorrect labelling,MODERATE,Himachal Pradesh,2024-05-31,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0150,Amoxicillin 250mg,antibiotic,capsule,Universal Pharma,B8601E,Failed dissolution test,MODERATE,Madhya Pradesh,2025-05-20,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0151,Vitamin B-Complex,supplement,oral liquid,Universal Pharma,B3473D,Particulate matter found,MODERATE,Uttar Pradesh,2024-11-19,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0152,Metformin 500mg,antidiabetic,tablet,Apex Drugs Ltd,B9312A,Diethylene glycol contamination,CRITICAL,Maharashtra,2024-12-26,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0153,Paracetamol IP 500mg,antipyretic,oral tablet,Maiden Pharmaceuticals,B2479E,Incorrect labelling,MODERATE,Madhya Pradesh,2024-03-19,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0154,Azithromycin 500mg,antibiotic,tablet,Trust Remedies,B4084C,Diethylene glycol contamination,CRITICAL,Madhya Pradesh,2025-04-05,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0155,Amoxicillin 250mg,antibiotic,capsule,Maiden Pharmaceuticals,B2381E,Failed disintegration,HIGH,Himachal Pradesh,2024-12-17,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0156,Telmisartan 40mg,antihypertensive,tablet,Shadow Formulations,B6962C,Ethylene glycol contamination,CRITICAL,Maharashtra,2024-06-11,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0157,Cefixime 200mg,antibiotic,tablet,Universal Pharma,B2079C,Particulate matter found,HIGH,Uttar Pradesh,2024-12-08,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0158,Metformin 500mg,antidiabetic,tablet,Trust Remedies,B2335E,Particulate matter found,MODERATE,Himachal Pradesh,2024-12-07,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0159,Dextromethorphan Syrup,antitussive,oral liquid,Digital Vision,B7171F,Particulate matter found,HIGH,Tamil Nadu,2024-11-13,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0160,Azithromycin 500mg,antibiotic,tablet,Marion Biotech,B6928A,Spurious - no active ingredient,CRITICAL,Tamil Nadu,2025-06-04,NO,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0161,Cefixime 200mg,antibiotic,tablet,Aishwarya Healthcare,B3538A,Microbial contamination,MODERATE,Maharashtra,2024-05-20,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0162,Azithromycin 500mg,antibiotic,tablet,Trust Remedies,B6517E,Ethylene glycol contamination,CRITICAL,Himachal Pradesh,2024-02-08,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0163,Amoxicillin 250mg,antibiotic,capsule,Digital Vision,B1715D,Sub-potent active ingredient,MODERATE,Tamil Nadu,2025-03-24,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0164,Telmisartan 40mg,antihypertensive,tablet,Apex Drugs Ltd,B9749B,Failed assay,LOW,Maharashtra,2024-08-27,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0165,Pantoprazole 40mg,PPI,tablet,Synesis Medical,B5616D,Particulate matter found,LOW,Punjab,2025-04-17,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0166,Pantoprazole 40mg,PPI,tablet,Apex Drugs Ltd,B8873C,Sub-potent active ingredient,MODERATE,Punjab,2024-02-23,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0167,Azithromycin 500mg,antibiotic,tablet,Marion Biotech,B5469D,Failed assay,HIGH,Punjab,2024-06-13,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0168,Pantoprazole 40mg,PPI,tablet,Aishwarya Healthcare,B1872D,Incorrect labelling,HIGH,Punjab,2025-02-28,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0169,Cough Syrup (DEG-risk),antitussive,oral liquid,Synesis Medical,B2623F,Microbial contamination,HIGH,Tamil Nadu,2024-11-22,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0170,Metformin 500mg,antidiabetic,tablet,Aishwarya Healthcare,B1086A,Sub-potent active ingredient,LOW,Haryana,2025-04-04,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0171,Azithromycin 500mg,antibiotic,tablet,Trust Remedies,B5720B,Particulate matter found,LOW,Maharashtra,2024-04-23,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0172,Vitamin B-Complex,supplement,oral liquid,Aishwarya Healthcare,B9782A,Failed dissolution test,HIGH,Punjab,2025-05-26,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0173,Metformin 500mg,antidiabetic,tablet,Globion India,B4941E,Diethylene glycol contamination,CRITICAL,Telangana,2024-12-27,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0174,Cough Syrup (DEG-risk),antitussive,oral liquid,Shadow Formulations,B9914E,Incorrect labelling,HIGH,Punjab,2025-06-22,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0175,Telmisartan 40mg,antihypertensive,tablet,Maiden Pharmaceuticals,B5155F,Spurious - no active ingredient,CRITICAL,Haryana,2025-01-17,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0176,Pantoprazole 40mg,PPI,tablet,Trust Remedies,B1726C,Failed dissolution test,MODERATE,Punjab,2024-05-16,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0177,Telmisartan 40mg,antihypertensive,tablet,Trust Remedies,B2033F,Failed disintegration,MODERATE,West Bengal,2024-05-18,YES,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0178,Pantoprazole 40mg,PPI,tablet,Maiden Pharmaceuticals,B7524E,Incorrect labelling,MODERATE,West Bengal,2025-06-11,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0179,Pantoprazole 40mg,PPI,tablet,Riemann Labs,B5476A,Incorrect labelling,HIGH,Tamil Nadu,2024-12-05,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0180,Telmisartan 40mg,antihypertensive,tablet,Globion India,B9151C,Incorrect labelling,MODERATE,Punjab,2025-05-23,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0181,Dextromethorphan Syrup,antitussive,oral liquid,Marion Biotech,B9937C,Spurious - no active ingredient,CRITICAL,Tamil Nadu,2024-07-03,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0182,Metformin 500mg,antidiabetic,tablet,Riemann Labs,B8272C,Failed disintegration,LOW,West Bengal,2024-06-19,YES,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0183,Cefixime 200mg,antibiotic,tablet,Apex Drugs Ltd,B1939A,Spurious - no active ingredient,CRITICAL,Telangana,2024-10-08,NO,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0184,Amoxicillin 250mg,antibiotic,capsule,Maiden Pharmaceuticals,B3068A,Sub-potent active ingredient,LOW,Gujarat,2024-02-05,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0185,Dextromethorphan Syrup,antitussive,oral liquid,Apex Drugs Ltd,B8371C,Diethylene glycol contamination,CRITICAL,Tamil Nadu,2024-06-06,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0186,Cough Syrup (DEG-risk),antitussive,oral liquid,Apex Drugs Ltd,B6150F,Sub-potent active ingredient,MODERATE,Maharashtra,2025-02-11,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0187,Amoxicillin 250mg,antibiotic,capsule,Aishwarya Healthcare,B2929C,Ethylene glycol contamination,CRITICAL,Maharashtra,2025-01-31,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0188,Pantoprazole 40mg,PPI,tablet,Apex Drugs Ltd,B3009B,Failed assay,LOW,Uttar Pradesh,2024-07-23,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0189,Telmisartan 40mg,antihypertensive,tablet,Marion Biotech,B9882C,Incorrect labelling,MODERATE,Maharashtra,2024-03-07,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0190,Amoxicillin 250mg,antibiotic,capsule,Synesis Medical,B2988B,Ethylene glycol contamination,CRITICAL,Himachal Pradesh,2024-08-17,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0191,Telmisartan 40mg,antihypertensive,tablet,Maiden Pharmaceuticals,B3126E,Incorrect labelling,MODERATE,Uttar Pradesh,2025-04-23,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0192,Telmisartan 40mg,antihypertensive,tablet,Shadow Formulations,B2208B,Spurious - no active ingredient,CRITICAL,Tamil Nadu,2025-02-23,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0193,Azithromycin 500mg,antibiotic,tablet,Synesis Medical,B8088E,Sub-potent active ingredient,MODERATE,Haryana,2024-05-12,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0194,Metformin 500mg,antidiabetic,tablet,Digital Vision,B6669E,Sub-potent active ingredient,MODERATE,Maharashtra,2024-08-18,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0195,Azithromycin 500mg,antibiotic,tablet,Riemann Labs,B9234F,Sub-potent active ingredient,MODERATE,Himachal Pradesh,2024-04-05,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0196,Amoxicillin 250mg,antibiotic,capsule,Universal Pharma,B1464A,Particulate matter found,MODERATE,Haryana,2024-02-12,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0197,Metformin 500mg,antidiabetic,tablet,Universal Pharma,B9159F,Microbial contamination,LOW,Punjab,2024-02-01,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0198,Telmisartan 40mg,antihypertensive,tablet,Pharma Impex,B8430A,Spurious - no active ingredient,CRITICAL,Haryana,2024-10-31,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0199,Telmisartan 40mg,antihypertensive,tablet,Pharma Impex,B6231F,Incorrect labelling,MODERATE,Tamil Nadu,2024-11-16,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0200,Cefixime 200mg,antibiotic,tablet,Shadow Formulations,B6228B,Ethylene glycol contamination,CRITICAL,West Bengal,2024-04-18,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0201,Telmisartan 40mg,antihypertensive,tablet,Pharma Impex,B5754D,Sub-potent active ingredient,HIGH,Madhya Pradesh,2024-02-21,NO,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0202,Amoxicillin 250mg,antibiotic,capsule,Synesis Medical,B3610D,Particulate matter found,MODERATE,Punjab,2024-07-13,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0203,Telmisartan 40mg,antihypertensive,tablet,Maiden Pharmaceuticals,B8491B,Failed dissolution test,LOW,Gujarat,2025-06-01,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0204,Metformin 500mg,antidiabetic,tablet,Aishwarya Healthcare,B9793A,Particulate matter found,LOW,Uttar Pradesh,2024-10-19,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0205,Cefixime 200mg,antibiotic,tablet,Globion India,B1838E,Incorrect labelling,HIGH,Punjab,2025-02-14,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0206,Cough Syrup (DEG-risk),antitussive,oral liquid,Globion India,B5582E,Ethylene glycol contamination,CRITICAL,Madhya Pradesh,2025-04-06,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0207,Cough Syrup (DEG-risk),antitussive,oral liquid,Globion India,B3363B,Incorrect labelling,MODERATE,Madhya Pradesh,2025-01-09,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0208,Paracetamol IP 500mg,antipyretic,oral tablet,Maiden Pharmaceuticals,B9508D,Sub-potent active ingredient,MODERATE,Himachal Pradesh,2025-04-30,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0209,Cefixime 200mg,antibiotic,tablet,Apex Drugs Ltd,B5902E,Incorrect labelling,MODERATE,Tamil Nadu,2025-02-06,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0210,Telmisartan 40mg,antihypertensive,tablet,Trust Remedies,B1272C,Particulate matter found,MODERATE,Tamil Nadu,2025-05-01,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0211,Vitamin B-Complex,supplement,oral liquid,Riemann Labs,B5350F,Diethylene glycol contamination,CRITICAL,Madhya Pradesh,2025-04-30,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0212,Paracetamol IP 500mg,antipyretic,oral tablet,Apex Drugs Ltd,B7229B,Failed disintegration,MODERATE,Gujarat,2025-06-20,YES,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0213,Cough Syrup (DEG-risk),antitussive,oral liquid,Pharma Impex,B6139D,Diethylene glycol contamination,CRITICAL,Himachal Pradesh,2025-03-27,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0214,Pantoprazole 40mg,PPI,tablet,Globion India,B2020F,Ethylene glycol contamination,CRITICAL,Himachal Pradesh,2025-04-27,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0215,Azithromycin 500mg,antibiotic,tablet,Synesis Medical,B3837D,Failed disintegration,LOW,Punjab,2024-11-17,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0216,Metformin 500mg,antidiabetic,tablet,Apex Drugs Ltd,B5571E,Failed disintegration,MODERATE,Maharashtra,2024-09-09,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0217,Metformin 500mg,antidiabetic,tablet,Riemann Labs,B8861C,Microbial contamination,LOW,Punjab,2024-11-20,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0218,Metformin 500mg,antidiabetic,tablet,Riemann Labs,B6654B,Failed dissolution test,LOW,Maharashtra,2025-02-08,YES,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0219,Cough Syrup (DEG-risk),antitussive,oral liquid,Synesis Medical,B4505B,Failed disintegration,MODERATE,Punjab,2025-05-05,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0220,Metformin 500mg,antidiabetic,tablet,Digital Vision,B1831F,Failed dissolution test,MODERATE,Punjab,2024-09-05,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0221,Cough Syrup (DEG-risk),antitussive,oral liquid,Globion India,B3252A,Incorrect labelling,LOW,Punjab,2024-04-12,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0222,Telmisartan 40mg,antihypertensive,tablet,Aishwarya Healthcare,B5676F,Microbial contamination,MODERATE,Haryana,2024-11-24,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0223,Vitamin B-Complex,supplement,oral liquid,Pharma Impex,B3868D,Ethylene glycol contamination,CRITICAL,Himachal Pradesh,2024-02-08,YES,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0224,Paracetamol IP 500mg,antipyretic,oral tablet,Globion India,B1613A,Failed disintegration,MODERATE,Maharashtra,2024-10-23,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0225,Cefixime 200mg,antibiotic,tablet,Riemann Labs,B9261D,Failed disintegration,LOW,Maharashtra,2024-05-17,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0226,Amoxicillin 250mg,antibiotic,capsule,Trust Remedies,B1230F,Failed disintegration,MODERATE,Tamil Nadu,2024-07-09,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0227,Pantoprazole 40mg,PPI,tablet,Digital Vision,B9442C,Particulate matter found,LOW,Uttar Pradesh,2025-03-13,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0228,Amoxicillin 250mg,antibiotic,capsule,Aishwarya Healthcare,B5272D,Incorrect labelling,MODERATE,Gujarat,2024-01-07,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0229,Cefixime 200mg,antibiotic,tablet,Riemann Labs,B6890F,Particulate matter found,HIGH,Gujarat,2024-09-24,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0230,Metformin 500mg,antidiabetic,tablet,Digital Vision,B6095F,Spurious - no active ingredient,CRITICAL,Uttar Pradesh,2025-05-29,NO,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0231,Cefixime 200mg,antibiotic,tablet,Apex Drugs Ltd,B8834B,Microbial contamination,MODERATE,West Bengal,2024-05-16,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0232,Dextromethorphan Syrup,antitussive,oral liquid,Trust Remedies,B9806F,Ethylene glycol contamination,CRITICAL,Gujarat,2025-04-27,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0233,Vitamin B-Complex,supplement,oral liquid,Marion Biotech,B9653F,Ethylene glycol contamination,CRITICAL,Tamil Nadu,2025-04-02,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0234,Vitamin B-Complex,supplement,oral liquid,Marion Biotech,B4312E,Diethylene glycol contamination,CRITICAL,Punjab,2025-06-01,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0235,Cefixime 200mg,antibiotic,tablet,Shadow Formulations,B9008A,Failed disintegration,HIGH,Punjab,2024-07-29,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0236,Amoxicillin 250mg,antibiotic,capsule,Shadow Formulations,B1945E,Spurious - no active ingredient,CRITICAL,West Bengal,2025-04-12,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0237,Paracetamol IP 500mg,antipyretic,oral tablet,Globion India,B2196A,Failed assay,HIGH,Telangana,2024-08-11,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0238,Paracetamol IP 500mg,antipyretic,oral tablet,Marion Biotech,B7698B,Failed disintegration,HIGH,Himachal Pradesh,2024-10-20,NO,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0239,Dextromethorphan Syrup,antitussive,oral liquid,Synesis Medical,B7184D,Spurious - no active ingredient,CRITICAL,Uttar Pradesh,2025-04-04,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0240,Azithromycin 500mg,antibiotic,tablet,Digital Vision,B9802D,Incorrect labelling,HIGH,Punjab,2024-07-01,NO,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0241,Paracetamol IP 500mg,antipyretic,oral tablet,Maiden Pharmaceuticals,B9715D,Failed assay,LOW,Gujarat,2025-03-10,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0242,Metformin 500mg,antidiabetic,tablet,Pharma Impex,B1256B,Failed dissolution test,HIGH,Gujarat,2025-03-05,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0243,Telmisartan 40mg,antihypertensive,tablet,Apex Drugs Ltd,B1724D,Diethylene glycol contamination,CRITICAL,West Bengal,2024-09-07,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0244,Pantoprazole 40mg,PPI,tablet,Maiden Pharmaceuticals,B6224E,Sub-potent active ingredient,MODERATE,Madhya Pradesh,2024-08-27,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0245,Pantoprazole 40mg,PPI,tablet,Riemann Labs,B5923C,Sub-potent active ingredient,MODERATE,Haryana,2025-02-27,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0246,Amoxicillin 250mg,antibiotic,capsule,Universal Pharma,B1768C,Spurious - no active ingredient,CRITICAL,Telangana,2025-05-22,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0247,Dextromethorphan Syrup,antitussive,oral liquid,Globion India,B4012E,Sub-potent active ingredient,MODERATE,West Bengal,2025-01-20,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0248,Amoxicillin 250mg,antibiotic,capsule,Aishwarya Healthcare,B7824E,Diethylene glycol contamination,CRITICAL,Punjab,2025-02-26,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0249,Pantoprazole 40mg,PPI,tablet,Riemann Labs,B8369C,Microbial contamination,MODERATE,Uttar Pradesh,2024-03-21,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0250,Paracetamol IP 500mg,antipyretic,oral tablet,Riemann Labs,B2192B,Spurious - no active ingredient,CRITICAL,Madhya Pradesh,2024-02-10,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0251,Telmisartan 40mg,antihypertensive,tablet,Pharma Impex,B4470B,Incorrect labelling,MODERATE,Uttar Pradesh,2024-01-16,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0252,Pantoprazole 40mg,PPI,tablet,Trust Remedies,B4921E,Particulate matter found,MODERATE,Tamil Nadu,2025-02-10,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0253,Azithromycin 500mg,antibiotic,tablet,Universal Pharma,B6892E,Incorrect labelling,MODERATE,West Bengal,2024-09-24,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0254,Telmisartan 40mg,antihypertensive,tablet,Synesis Medical,B7781A,Microbial contamination,MODERATE,Madhya Pradesh,2024-11-16,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0255,Paracetamol IP 500mg,antipyretic,oral tablet,Riemann Labs,B5836B,Ethylene glycol contamination,CRITICAL,Gujarat,2025-03-03,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0256,Dextromethorphan Syrup,antitussive,oral liquid,Apex Drugs Ltd,B5216D,Microbial contamination,LOW,West Bengal,2024-12-11,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0257,Cefixime 200mg,antibiotic,tablet,Digital Vision,B9882F,Sub-potent active ingredient,LOW,Haryana,2024-07-07,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0258,Cough Syrup (DEG-risk),antitussive,oral liquid,Universal Pharma,B7756B,Diethylene glycol contamination,CRITICAL,Gujarat,2024-01-07,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0259,Amoxicillin 250mg,antibiotic,capsule,Maiden Pharmaceuticals,B1990E,Microbial contamination,LOW,Madhya Pradesh,2025-01-17,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0260,Paracetamol IP 500mg,antipyretic,oral tablet,Maiden Pharmaceuticals,B1194A,Ethylene glycol contamination,CRITICAL,Punjab,2025-02-25,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0261,Azithromycin 500mg,antibiotic,tablet,Riemann Labs,B8054B,Diethylene glycol contamination,CRITICAL,Uttar Pradesh,2025-05-29,YES,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0262,Azithromycin 500mg,antibiotic,tablet,Digital Vision,B5135C,Microbial contamination,MODERATE,Maharashtra,2025-06-23,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0263,Dextromethorphan Syrup,antitussive,oral liquid,Aishwarya Healthcare,B5914F,Particulate matter found,MODERATE,Uttar Pradesh,2024-08-19,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0264,Paracetamol IP 500mg,antipyretic,oral tablet,Marion Biotech,B7179E,Spurious - no active ingredient,CRITICAL,West Bengal,2025-01-23,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0265,Amoxicillin 250mg,antibiotic,capsule,Marion Biotech,B2562E,Failed disintegration,LOW,Haryana,2024-12-05,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0266,Vitamin B-Complex,supplement,oral liquid,Aishwarya Healthcare,B5593E,Failed assay,HIGH,Madhya Pradesh,2024-03-17,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0267,Cefixime 200mg,antibiotic,tablet,Maiden Pharmaceuticals,B2260C,Microbial contamination,MODERATE,Himachal Pradesh,2025-02-11,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0268,Dextromethorphan Syrup,antitussive,oral liquid,Universal Pharma,B7288F,Ethylene glycol contamination,CRITICAL,Himachal Pradesh,2024-12-05,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0269,Cough Syrup (DEG-risk),antitussive,oral liquid,Shadow Formulations,B8161B,Incorrect labelling,HIGH,Uttar Pradesh,2024-04-10,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0270,Vitamin B-Complex,supplement,oral liquid,Globion India,B8381D,Incorrect labelling,HIGH,Gujarat,2024-10-06,NO,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0271,Dextromethorphan Syrup,antitussive,oral liquid,Digital Vision,B5839B,Particulate matter found,LOW,Uttar Pradesh,2024-03-28,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0272,Amoxicillin 250mg,antibiotic,capsule,Trust Remedies,B6909A,Spurious - no active ingredient,CRITICAL,Uttar Pradesh,2024-11-20,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0273,Cefixime 200mg,antibiotic,tablet,Riemann Labs,B4070D,Failed dissolution test,MODERATE,West Bengal,2024-03-30,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0274,Cough Syrup (DEG-risk),antitussive,oral liquid,Maiden Pharmaceuticals,B6315D,Failed dissolution test,MODERATE,Haryana,2024-04-05,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0275,Cough Syrup (DEG-risk),antitussive,oral liquid,Trust Remedies,B9537B,Ethylene glycol contamination,CRITICAL,Telangana,2024-09-05,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0276,Metformin 500mg,antidiabetic,tablet,Riemann Labs,B2036B,Failed assay,LOW,Telangana,2024-05-29,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0277,Cough Syrup (DEG-risk),antitussive,oral liquid,Synesis Medical,B4203D,Failed assay,MODERATE,Uttar Pradesh,2025-05-22,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0278,Dextromethorphan Syrup,antitussive,oral liquid,Synesis Medical,B8212C,Particulate matter found,LOW,Telangana,2024-12-03,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0279,Vitamin B-Complex,supplement,oral liquid,Digital Vision,B8848C,Failed assay,MODERATE,Himachal Pradesh,2024-07-24,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0280,Metformin 500mg,antidiabetic,tablet,Trust Remedies,B7161C,Failed disintegration,MODERATE,Telangana,2024-11-29,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0281,Pantoprazole 40mg,PPI,tablet,Apex Drugs Ltd,B1440F,Ethylene glycol contamination,CRITICAL,West Bengal,2024-07-03,YES,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0282,Pantoprazole 40mg,PPI,tablet,Aishwarya Healthcare,B9180B,Failed assay,HIGH,Maharashtra,2025-02-22,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0283,Dextromethorphan Syrup,antitussive,oral liquid,Globion India,B7566E,Failed dissolution test,LOW,Punjab,2025-05-05,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0284,Dextromethorphan Syrup,antitussive,oral liquid,Shadow Formulations,B9796E,Diethylene glycol contamination,CRITICAL,Uttar Pradesh,2025-01-03,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0285,Pantoprazole 40mg,PPI,tablet,Universal Pharma,B7547C,Incorrect labelling,MODERATE,Telangana,2024-02-15,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0286,Pantoprazole 40mg,PPI,tablet,Shadow Formulations,B8303C,Ethylene glycol contamination,CRITICAL,Telangana,2024-08-14,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0287,Vitamin B-Complex,supplement,oral liquid,Trust Remedies,B6651A,Ethylene glycol contamination,CRITICAL,West Bengal,2024-06-03,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0288,Dextromethorphan Syrup,antitussive,oral liquid,Marion Biotech,B6110C,Failed dissolution test,MODERATE,West Bengal,2024-12-22,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0289,Cefixime 200mg,antibiotic,tablet,Aishwarya Healthcare,B6225A,Failed dissolution test,LOW,Maharashtra,2025-04-08,YES,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0290,Paracetamol IP 500mg,antipyretic,oral tablet,Synesis Medical,B9454B,Failed dissolution test,MODERATE,Punjab,2024-09-06,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0291,Telmisartan 40mg,antihypertensive,tablet,Pharma Impex,B4053F,Spurious - no active ingredient,CRITICAL,Telangana,2024-07-07,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0292,Pantoprazole 40mg,PPI,tablet,Aishwarya Healthcare,B1072F,Particulate matter found,LOW,Gujarat,2025-02-02,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0293,Cough Syrup (DEG-risk),antitussive,oral liquid,Apex Drugs Ltd,B6340B,Failed dissolution test,MODERATE,West Bengal,2025-01-09,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0294,Telmisartan 40mg,antihypertensive,tablet,Shadow Formulations,B2871C,Incorrect labelling,LOW,Tamil Nadu,2025-02-05,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0295,Metformin 500mg,antidiabetic,tablet,Apex Drugs Ltd,B6131A,Particulate matter found,HIGH,Gujarat,2024-05-17,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0296,Amoxicillin 250mg,antibiotic,capsule,Shadow Formulations,B3258E,Spurious - no active ingredient,CRITICAL,Telangana,2025-03-04,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0297,Azithromycin 500mg,antibiotic,tablet,Trust Remedies,B5732B,Sub-potent active ingredient,MODERATE,Himachal Pradesh,2025-05-16,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0298,Paracetamol IP 500mg,antipyretic,oral tablet,Synesis Medical,B3236B,Diethylene glycol contamination,CRITICAL,Telangana,2025-05-11,YES,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0299,Azithromycin 500mg,antibiotic,tablet,Universal Pharma,B7809F,Failed disintegration,LOW,West Bengal,2025-05-18,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0300,Paracetamol IP 500mg,antipyretic,oral tablet,Pharma Impex,B4683E,Failed assay,HIGH,Maharashtra,2024-10-08,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0301,Telmisartan 40mg,antihypertensive,tablet,Shadow Formulations,B2871C,Ethylene glycol contamination,CRITICAL,Punjab,2024-04-25,YES,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0302,Cefixime 200mg,antibiotic,tablet,Shadow Formulations,B9951B,Diethylene glycol contamination,CRITICAL,Telangana,2025-03-27,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0303,Pantoprazole 40mg,PPI,tablet,Riemann Labs,B5305C,Diethylene glycol contamination,CRITICAL,Uttar Pradesh,2025-04-05,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0304,Cough Syrup (DEG-risk),antitussive,oral liquid,Pharma Impex,B3719E,Microbial contamination,MODERATE,Himachal Pradesh,2025-03-14,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0305,Paracetamol IP 500mg,antipyretic,oral tablet,Apex Drugs Ltd,B6302F,Incorrect labelling,MODERATE,Maharashtra,2024-06-21,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0306,Azithromycin 500mg,antibiotic,tablet,Universal Pharma,B1971C,Failed dissolution test,MODERATE,Himachal Pradesh,2025-02-25,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0307,Amoxicillin 250mg,antibiotic,capsule,Trust Remedies,B9019B,Incorrect labelling,MODERATE,Madhya Pradesh,2025-02-06,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0308,Dextromethorphan Syrup,antitussive,oral liquid,Aishwarya Healthcare,B9447F,Failed dissolution test,HIGH,Maharashtra,2025-02-16,NO,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0309,Telmisartan 40mg,antihypertensive,tablet,Aishwarya Healthcare,B8511F,Incorrect labelling,HIGH,Tamil Nadu,2024-04-05,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0310,Dextromethorphan Syrup,antitussive,oral liquid,Pharma Impex,B9105C,Spurious - no active ingredient,CRITICAL,Tamil Nadu,2024-08-04,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0311,Vitamin B-Complex,supplement,oral liquid,Digital Vision,B1793A,Particulate matter found,LOW,Uttar Pradesh,2024-12-17,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0312,Paracetamol IP 500mg,antipyretic,oral tablet,Marion Biotech,B1011D,Sub-potent active ingredient,LOW,Gujarat,2025-04-12,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0313,Metformin 500mg,antidiabetic,tablet,Digital Vision,B5102A,Failed assay,HIGH,Tamil Nadu,2025-01-04,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0314,Paracetamol IP 500mg,antipyretic,oral tablet,Globion India,B2494F,Failed assay,MODERATE,Uttar Pradesh,2025-03-15,YES,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0315,Amoxicillin 250mg,antibiotic,capsule,Apex Drugs Ltd,B1132F,Microbial contamination,LOW,Tamil Nadu,2024-01-10,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0316,Dextromethorphan Syrup,antitussive,oral liquid,Trust Remedies,B4751D,Sub-potent active ingredient,LOW,Uttar Pradesh,2024-03-13,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0317,Cefixime 200mg,antibiotic,tablet,Synesis Medical,B3181F,Failed assay,MODERATE,Himachal Pradesh,2025-01-26,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0318,Vitamin B-Complex,supplement,oral liquid,Universal Pharma,B4490F,Sub-potent active ingredient,LOW,Himachal Pradesh,2024-12-25,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0319,Telmisartan 40mg,antihypertensive,tablet,Pharma Impex,B3017E,Failed dissolution test,HIGH,Telangana,2024-05-23,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0320,Amoxicillin 250mg,antibiotic,capsule,Pharma Impex,B5668F,Failed assay,HIGH,Haryana,2024-09-11,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0321,Metformin 500mg,antidiabetic,tablet,Pharma Impex,B4090F,Ethylene glycol contamination,CRITICAL,Telangana,2025-06-05,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0322,Paracetamol IP 500mg,antipyretic,oral tablet,Pharma Impex,B4949D,Failed disintegration,LOW,Madhya Pradesh,2024-04-25,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0323,Paracetamol IP 500mg,antipyretic,oral tablet,Synesis Medical,B7895C,Incorrect labelling,MODERATE,Punjab,2025-01-31,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0324,Cough Syrup (DEG-risk),antitussive,oral liquid,Maiden Pharmaceuticals,B5295B,Particulate matter found,HIGH,Haryana,2024-01-15,NO,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0325,Dextromethorphan Syrup,antitussive,oral liquid,Shadow Formulations,B7590A,Failed assay,LOW,Punjab,2025-03-09,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0326,Cough Syrup (DEG-risk),antitussive,oral liquid,Riemann Labs,B9788C,Failed dissolution test,MODERATE,Telangana,2024-06-08,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0327,Cough Syrup (DEG-risk),antitussive,oral liquid,Riemann Labs,B1948B,Spurious - no active ingredient,CRITICAL,Uttar Pradesh,2024-09-01,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0328,Vitamin B-Complex,supplement,oral liquid,Apex Drugs Ltd,B3877A,Diethylene glycol contamination,CRITICAL,Haryana,2024-11-12,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0329,Paracetamol IP 500mg,antipyretic,oral tablet,Digital Vision,B9474F,Failed disintegration,MODERATE,Maharashtra,2025-06-19,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0330,Metformin 500mg,antidiabetic,tablet,Trust Remedies,B8034C,Failed dissolution test,HIGH,Punjab,2024-12-09,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0331,Vitamin B-Complex,supplement,oral liquid,Universal Pharma,B9368C,Failed dissolution test,LOW,Haryana,2025-04-11,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0332,Cefixime 200mg,antibiotic,tablet,Digital Vision,B4742F,Failed assay,HIGH,Punjab,2024-04-28,YES,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0333,Paracetamol IP 500mg,antipyretic,oral tablet,Pharma Impex,B6963D,Diethylene glycol contamination,CRITICAL,Himachal Pradesh,2025-04-28,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0334,Paracetamol IP 500mg,antipyretic,oral tablet,Shadow Formulations,B6272B,Spurious - no active ingredient,CRITICAL,Telangana,2024-08-17,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0335,Cough Syrup (DEG-risk),antitussive,oral liquid,Apex Drugs Ltd,B1862B,Incorrect labelling,HIGH,Gujarat,2025-05-29,NO,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0336,Dextromethorphan Syrup,antitussive,oral liquid,Marion Biotech,B6362A,Failed disintegration,MODERATE,Punjab,2024-11-14,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0337,Metformin 500mg,antidiabetic,tablet,Apex Drugs Ltd,B7033E,Failed assay,MODERATE,West Bengal,2025-04-20,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0338,Azithromycin 500mg,antibiotic,tablet,Pharma Impex,B1391B,Sub-potent active ingredient,HIGH,Punjab,2025-02-23,NO,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0339,Paracetamol IP 500mg,antipyretic,oral tablet,Synesis Medical,B6038A,Diethylene glycol contamination,CRITICAL,Gujarat,2025-01-20,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0340,Pantoprazole 40mg,PPI,tablet,Globion India,B5584A,Failed disintegration,HIGH,Haryana,2024-05-25,NO,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0341,Azithromycin 500mg,antibiotic,tablet,Globion India,B2565E,Incorrect labelling,LOW,Himachal Pradesh,2024-03-27,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0342,Vitamin B-Complex,supplement,oral liquid,Apex Drugs Ltd,B3141B,Diethylene glycol contamination,CRITICAL,Maharashtra,2025-03-21,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0343,Cefixime 200mg,antibiotic,tablet,Globion India,B5455B,Incorrect labelling,MODERATE,Uttar Pradesh,2025-04-08,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0344,Vitamin B-Complex,supplement,oral liquid,Marion Biotech,B8365D,Sub-potent active ingredient,HIGH,Tamil Nadu,2024-06-17,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0345,Pantoprazole 40mg,PPI,tablet,Aishwarya Healthcare,B2964A,Failed assay,LOW,Himachal Pradesh,2024-09-28,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0346,Vitamin B-Complex,supplement,oral liquid,Maiden Pharmaceuticals,B2494F,Microbial contamination,MODERATE,Gujarat,2024-05-31,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0347,Paracetamol IP 500mg,antipyretic,oral tablet,Universal Pharma,B1509D,Failed assay,MODERATE,West Bengal,2024-06-27,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0348,Cough Syrup (DEG-risk),antitussive,oral liquid,Aishwarya Healthcare,B1195A,Failed dissolution test,MODERATE,Gujarat,2024-05-04,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0349,Cefixime 200mg,antibiotic,tablet,Universal Pharma,B1357A,Failed dissolution test,MODERATE,Gujarat,2024-03-17,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0350,Amoxicillin 250mg,antibiotic,capsule,Marion Biotech,B8552A,Incorrect labelling,HIGH,Himachal Pradesh,2024-02-13,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0351,Dextromethorphan Syrup,antitussive,oral liquid,Aishwarya Healthcare,B7990B,Diethylene glycol contamination,CRITICAL,Tamil Nadu,2025-01-26,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0352,Amoxicillin 250mg,antibiotic,capsule,Riemann Labs,B1567E,Failed assay,LOW,Madhya Pradesh,2024-06-01,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0353,Telmisartan 40mg,antihypertensive,tablet,Globion India,B1999A,Ethylene glycol contamination,CRITICAL,Maharashtra,2025-05-05,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0354,Dextromethorphan Syrup,antitussive,oral liquid,Pharma Impex,B9907A,Ethylene glycol contamination,CRITICAL,Telangana,2024-09-12,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0355,Cefixime 200mg,antibiotic,tablet,Aishwarya Healthcare,B6636E,Ethylene glycol contamination,CRITICAL,Punjab,2025-05-11,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0356,Metformin 500mg,antidiabetic,tablet,Digital Vision,B4588A,Diethylene glycol contamination,CRITICAL,Maharashtra,2024-11-22,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0357,Telmisartan 40mg,antihypertensive,tablet,Shadow Formulations,B2640B,Incorrect labelling,MODERATE,Gujarat,2024-06-12,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0358,Paracetamol IP 500mg,antipyretic,oral tablet,Pharma Impex,B3846B,Particulate matter found,LOW,Gujarat,2024-12-29,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0359,Cefixime 200mg,antibiotic,tablet,Apex Drugs Ltd,B3328E,Diethylene glycol contamination,CRITICAL,Gujarat,2024-12-26,YES,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0360,Telmisartan 40mg,antihypertensive,tablet,Shadow Formulations,B1621A,Failed assay,MODERATE,Haryana,2025-05-17,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0361,Azithromycin 500mg,antibiotic,tablet,Aishwarya Healthcare,B4300B,Diethylene glycol contamination,CRITICAL,Tamil Nadu,2024-12-05,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0362,Cefixime 200mg,antibiotic,tablet,Maiden Pharmaceuticals,B3320A,Diethylene glycol contamination,CRITICAL,Punjab,2024-05-31,YES,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0363,Cough Syrup (DEG-risk),antitussive,oral liquid,Synesis Medical,B6514C,Spurious - no active ingredient,CRITICAL,Tamil Nadu,2024-04-13,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0364,Dextromethorphan Syrup,antitussive,oral liquid,Universal Pharma,B6846B,Failed disintegration,MODERATE,Madhya Pradesh,2024-06-27,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0365,Metformin 500mg,antidiabetic,tablet,Digital Vision,B1530B,Sub-potent active ingredient,HIGH,Madhya Pradesh,2025-02-04,NO,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0366,Vitamin B-Complex,supplement,oral liquid,Pharma Impex,B3304C,Particulate matter found,HIGH,Uttar Pradesh,2025-05-23,NO,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0367,Amoxicillin 250mg,antibiotic,capsule,Universal Pharma,B1186C,Failed dissolution test,MODERATE,Gujarat,2025-04-02,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0368,Metformin 500mg,antidiabetic,tablet,Marion Biotech,B7323D,Diethylene glycol contamination,CRITICAL,Telangana,2024-02-19,YES,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0369,Dextromethorphan Syrup,antitussive,oral liquid,Aishwarya Healthcare,B9946D,Spurious - no active ingredient,CRITICAL,Uttar Pradesh,2024-12-25,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0370,Vitamin B-Complex,supplement,oral liquid,Universal Pharma,B2207A,Microbial contamination,MODERATE,Maharashtra,2025-04-07,YES,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0371,Cough Syrup (DEG-risk),antitussive,oral liquid,Marion Biotech,B3636F,Incorrect labelling,MODERATE,Uttar Pradesh,2025-01-19,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0372,Cough Syrup (DEG-risk),antitussive,oral liquid,Synesis Medical,B8066F,Particulate matter found,LOW,Himachal Pradesh,2024-02-01,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0373,Paracetamol IP 500mg,antipyretic,oral tablet,Marion Biotech,B7705F,Incorrect labelling,MODERATE,Punjab,2024-07-13,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0374,Metformin 500mg,antidiabetic,tablet,Universal Pharma,B2571A,Failed assay,MODERATE,Telangana,2024-08-31,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0375,Amoxicillin 250mg,antibiotic,capsule,Maiden Pharmaceuticals,B2435C,Incorrect labelling,HIGH,Madhya Pradesh,2025-03-13,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0376,Pantoprazole 40mg,PPI,tablet,Digital Vision,B2892C,Failed assay,HIGH,Telangana,2025-04-29,NO,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0377,Metformin 500mg,antidiabetic,tablet,Marion Biotech,B4029C,Ethylene glycol contamination,CRITICAL,Telangana,2025-01-31,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0378,Telmisartan 40mg,antihypertensive,tablet,Maiden Pharmaceuticals,B5315B,Failed assay,LOW,Maharashtra,2025-04-21,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0379,Cough Syrup (DEG-risk),antitussive,oral liquid,Marion Biotech,B1999D,Incorrect labelling,LOW,Punjab,2024-08-20,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0380,Telmisartan 40mg,antihypertensive,tablet,Apex Drugs Ltd,B2293D,Microbial contamination,LOW,Haryana,2024-11-02,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0381,Vitamin B-Complex,supplement,oral liquid,Universal Pharma,B8357B,Particulate matter found,MODERATE,Himachal Pradesh,2024-05-03,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0382,Amoxicillin 250mg,antibiotic,capsule,Maiden Pharmaceuticals,B8133B,Spurious - no active ingredient,CRITICAL,Himachal Pradesh,2024-03-21,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0383,Cough Syrup (DEG-risk),antitussive,oral liquid,Marion Biotech,B6343C,Spurious - no active ingredient,CRITICAL,Punjab,2025-02-10,NO,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0384,Vitamin B-Complex,supplement,oral liquid,Apex Drugs Ltd,B2843D,Ethylene glycol contamination,CRITICAL,Himachal Pradesh,2025-03-05,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0385,Vitamin B-Complex,supplement,oral liquid,Apex Drugs Ltd,B5687E,Failed dissolution test,HIGH,Tamil Nadu,2024-04-13,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0386,Telmisartan 40mg,antihypertensive,tablet,Apex Drugs Ltd,B3821C,Particulate matter found,LOW,Telangana,2024-02-08,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0387,Dextromethorphan Syrup,antitussive,oral liquid,Maiden Pharmaceuticals,B4892A,Spurious - no active ingredient,CRITICAL,West Bengal,2024-12-05,NO,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0388,Paracetamol IP 500mg,antipyretic,oral tablet,Synesis Medical,B9054F,Failed assay,MODERATE,Uttar Pradesh,2024-10-14,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0389,Metformin 500mg,antidiabetic,tablet,Trust Remedies,B7828E,Failed disintegration,MODERATE,Uttar Pradesh,2024-10-02,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0390,Dextromethorphan Syrup,antitussive,oral liquid,Trust Remedies,B9442B,Failed disintegration,MODERATE,Uttar Pradesh,2024-02-27,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0391,Amoxicillin 250mg,antibiotic,capsule,Shadow Formulations,B4158B,Particulate matter found,HIGH,Haryana,2024-06-26,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0392,Cefixime 200mg,antibiotic,tablet,Trust Remedies,B8605E,Microbial contamination,MODERATE,Telangana,2025-01-12,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0393,Paracetamol IP 500mg,antipyretic,oral tablet,Pharma Impex,B3909D,Incorrect labelling,LOW,Madhya Pradesh,2025-04-01,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0394,Metformin 500mg,antidiabetic,tablet,Trust Remedies,B7333A,Failed dissolution test,MODERATE,Himachal Pradesh,2024-01-29,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0395,Pantoprazole 40mg,PPI,tablet,Pharma Impex,B7709E,Microbial contamination,MODERATE,Haryana,2024-10-02,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0396,Paracetamol IP 500mg,antipyretic,oral tablet,Aishwarya Healthcare,B4666C,Sub-potent active ingredient,MODERATE,Madhya Pradesh,2024-01-09,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0397,Metformin 500mg,antidiabetic,tablet,Globion India,B8520C,Spurious - no active ingredient,CRITICAL,Gujarat,2024-12-23,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0398,Vitamin B-Complex,supplement,oral liquid,Globion India,B9380F,Particulate matter found,HIGH,Tamil Nadu,2024-01-08,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0399,Metformin 500mg,antidiabetic,tablet,Riemann Labs,B6509C,Failed dissolution test,LOW,Tamil Nadu,2024-03-06,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0400,Metformin 500mg,antidiabetic,tablet,Pharma Impex,B7620F,Sub-potent active ingredient,MODERATE,Tamil Nadu,2024-02-28,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0401,Telmisartan 40mg,antihypertensive,tablet,Riemann Labs,B7361F,Failed assay,LOW,Haryana,2025-02-18,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0402,Pantoprazole 40mg,PPI,tablet,Synesis Medical,B9311C,Microbial contamination,LOW,Himachal Pradesh,2025-01-02,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0403,Amoxicillin 250mg,antibiotic,capsule,Riemann Labs,B5237F,Failed dissolution test,LOW,Punjab,2024-05-11,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0404,Cefixime 200mg,antibiotic,tablet,Universal Pharma,B4659F,Failed dissolution test,MODERATE,Maharashtra,2024-12-29,NO,WHO Medical Product Alert,Monitoring
+CDSCO-2024-0405,Cefixime 200mg,antibiotic,tablet,Riemann Labs,B2929D,Particulate matter found,MODERATE,Haryana,2025-04-19,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0406,Vitamin B-Complex,supplement,oral liquid,Marion Biotech,B2963F,Failed disintegration,MODERATE,Telangana,2025-05-27,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0407,Amoxicillin 250mg,antibiotic,capsule,Digital Vision,B8496B,Microbial contamination,MODERATE,Tamil Nadu,2025-02-23,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0408,Cough Syrup (DEG-risk),antitussive,oral liquid,Aishwarya Healthcare,B1950A,Incorrect labelling,MODERATE,West Bengal,2024-11-16,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0409,Amoxicillin 250mg,antibiotic,capsule,Apex Drugs Ltd,B3120E,Sub-potent active ingredient,LOW,Telangana,2024-03-31,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0410,Telmisartan 40mg,antihypertensive,tablet,Globion India,B9745B,Diethylene glycol contamination,CRITICAL,Tamil Nadu,2024-02-08,YES,WHO Medical Product Alert,Recall + investigation
+CDSCO-2024-0411,Cefixime 200mg,antibiotic,tablet,Shadow Formulations,B5076B,Microbial contamination,HIGH,Tamil Nadu,2024-01-05,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0412,Azithromycin 500mg,antibiotic,tablet,Apex Drugs Ltd,B1749C,Failed assay,MODERATE,Maharashtra,2024-03-07,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0413,Azithromycin 500mg,antibiotic,tablet,Synesis Medical,B6615D,Spurious - no active ingredient,CRITICAL,Tamil Nadu,2024-05-17,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0414,Dextromethorphan Syrup,antitussive,oral liquid,Maiden Pharmaceuticals,B4460F,Microbial contamination,MODERATE,Haryana,2024-05-14,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0415,Cefixime 200mg,antibiotic,tablet,Trust Remedies,B5190E,Diethylene glycol contamination,CRITICAL,Madhya Pradesh,2025-01-19,YES,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0416,Paracetamol IP 500mg,antipyretic,oral tablet,Universal Pharma,B2897D,Failed dissolution test,HIGH,West Bengal,2024-02-19,NO,CDSCO Monthly Drug Alert,Recall + investigation
+CDSCO-2024-0417,Telmisartan 40mg,antihypertensive,tablet,Trust Remedies,B5933D,Sub-potent active ingredient,MODERATE,Uttar Pradesh,2024-01-10,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0418,Vitamin B-Complex,supplement,oral liquid,Trust Remedies,B9381F,Sub-potent active ingredient,LOW,Madhya Pradesh,2024-04-17,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0419,Cough Syrup (DEG-risk),antitussive,oral liquid,Aishwarya Healthcare,B9571B,Microbial contamination,MODERATE,Tamil Nadu,2024-09-26,NO,CDSCO Monthly Drug Alert,Monitoring
+CDSCO-2024-0420,Paracetamol IP 500mg,antipyretic,oral tablet,Shadow Formulations,B6416B,Failed disintegration,MODERATE,Haryana,2025-05-07,YES,CDSCO Monthly Drug Alert,Monitoring

@@ -1,0 +1,31 @@
+# TechCorp Research Agent — Requirements
+# pip install -r requirements_research_agent.txt
+
+langgraph==0.2.74
+langchain-core==0.3.59
+langchain-openai==0.2.14
+langchain-tavily==0.1.7
+openai==1.68.2
+python-dotenv==1.0.1
+streamlit==1.44.1
+
+# .env file needed in the same folder:
+#   OPENAI_API_KEY=sk-...
+#   TAVILY_API_KEY=tvly-...
+#
+# Free Tavily API key: https://tavily.com
+#
+# Run terminal agent:
+#   python research_agent.py "Impact of AI on HR practices in India"
+#
+# Run Streamlit UI:
+#   streamlit run research_app.py
+#
+# What happens on each run:
+#   NODE 1  plan_research      LLM breaks topic into 3-4 sub-queries
+#   NODE 2  search_0..3        Tavily searches all 4 in PARALLEL (fan-out)
+#   NODE 3  evaluate_sources   LLM grades every result for relevance
+#   NODE 4  synthesise_report  LLM writes the full structured report
+#   NODE 5  format_and_save    Saves as report_<topic>_<timestamp>.md
+#
+# Cost estimate: ~$0.05 per research run at gpt-4o-mini pricing

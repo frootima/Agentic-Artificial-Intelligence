@@ -1,0 +1,97 @@
+{
+  "name": "D25 Crop Failure Food Security Alert",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": { "interval": [{ "field": "hours", "hoursInterval": 24 }] }
+      },
+      "id": "schedule-trigger",
+      "name": "Daily Schedule",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://localhost:8000/assess",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [{ "name": "Content-Type", "value": "application/json" }]
+        },
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            { "name": "district", "value": "Marathwada" },
+            { "name": "assessment_date", "value": "={{ $now.format('yyyy-MM-dd') }}" }
+          ]
+        },
+        "options": {}
+      },
+      "id": "http-assess",
+      "name": "Call LangGraph Agent",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [460, 300]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": { "caseSensitive": true },
+          "conditions": [
+            {
+              "leftValue": "={{ $json.risk_level }}",
+              "rightValue": "CRITICAL",
+              "operator": { "type": "string", "operation": "equals" }
+            }
+          ]
+        },
+        "combineOperation": "any"
+      },
+      "id": "if-critical",
+      "name": "IF Risk = CRITICAL",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [680, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "const data = $input.first().json;\nreturn [{\n  json: {\n    summary: `🚨 CRITICAL FOOD SECURITY ALERT\\n` +\n             `District: ${data.district}\\n` +\n             `Crop: ${data.primary_crop}\\n` +\n             `NDVI: ${data.ndvi_status}\\n` +\n             `Rainfall deficit: ${data.rainfall_deficit_pct?.toFixed(1)}%\\n` +\n             `Mandi price change: ${data.price_change_pct?.toFixed(1)}%\\n` +\n             `\\nFull alert saved. Session: ${data.session_id}`,\n    risk_level: data.risk_level,\n    district: data.district,\n    elapsed_s: data.elapsed_s\n  }\n}];"
+      },
+      "id": "format-critical",
+      "name": "Format Critical Alert",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [900, 200]
+    },
+    {
+      "parameters": {
+        "jsCode": "const data = $input.first().json;\nreturn [{\n  json: {\n    summary: `ℹ️ Food Security Status: ${data.risk_level}\\n` +\n             `District: ${data.district} | Crop: ${data.primary_crop}\\n` +\n             `Session: ${data.session_id} | Elapsed: ${data.elapsed_s}s`,\n    risk_level: data.risk_level\n  }\n}];"
+      },
+      "id": "format-normal",
+      "name": "Format Normal Status",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [900, 400]
+    }
+  ],
+  "connections": {
+    "Daily Schedule": {
+      "main": [[{ "node": "Call LangGraph Agent", "type": "main", "index": 0 }]]
+    },
+    "Call LangGraph Agent": {
+      "main": [[{ "node": "IF Risk = CRITICAL", "type": "main", "index": 0 }]]
+    },
+    "IF Risk = CRITICAL": {
+      "main": [
+        [{ "node": "Format Critical Alert", "type": "main", "index": 0 }],
+        [{ "node": "Format Normal Status", "type": "main", "index": 0 }]
+      ]
+    }
+  },
+  "settings": { "executionOrder": "v1" },
+  "meta": {
+    "description": "D25 Skillvane Module 4: n8n orchestrates LangGraph food security agent. Import this file into n8n (localhost:5678). Requires crop_agent_server.py running on :8000.",
+    "how_to_import": "n8n UI → Workflows → Import from File → select this JSON"
+  }
+}

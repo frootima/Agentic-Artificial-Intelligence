@@ -1,0 +1,39 @@
+# Stock Market Analysis Agent — Requirements
+# pip install -r requirements_stock_agent.txt
+python==3.11.9
+langgraph==0.2.74
+langchain-core==0.3.59
+langchain-openai==0.2.14
+langchain-tavily==0.1.7
+openai==1.68.2
+python-dotenv==1.0.1
+
+yfinance==0.2.65
+ta==0.11.0
+pandas==2.2.3
+numpy==2.2.4
+
+streamlit==1.44.1
+
+# .env file (same folder or parent):
+#   OPENAI_API_KEY=sk-...
+#   TAVILY_API_KEY=tvly-...   (free at https://tavily.com)
+#
+# Run terminal agent:
+#   python stock_analysis_agent.py
+#   python stock_analysis_agent.py "INFY TCS WIPRO HDFCBANK ICICIBANK"
+#   python stock_analysis_agent.py "top Indian banking stocks"
+#
+# Run Streamlit UI:
+#   streamlit run stock_app.py
+#
+# What happens per run (approx 2-4 minutes for 10 stocks):
+#   NODE 1  plan_watchlist     LLM resolves query to tickers
+#   NODE 2  analyse_0..9       yfinance + TA + fundamentals + LLM (PARALLEL)
+#   NODE 3  fetch_news         Tavily real financial news per top candidate
+#   NODE 4  rank_stocks        LLM cross-stock conviction ranking
+#   NODE 5  generate_report    Full markdown report
+#   NODE 6  save_report        Saves stock_report_TIMESTAMP.md
+#
+# Cost estimate: ~$0.15-0.25 per run (gpt-4o for analysis, gpt-4o-mini for planning/grading)
+# Report output: stock_report_YYYYMMDD_HHMMSS.md in same folder

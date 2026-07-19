@@ -1,0 +1,56 @@
+# D22 Groundwater Contamination Intelligence — Requirements
+# pip install -r requirements_d22.txt
+
+# AutoGen (Module 4 · 4.2) — classic AG2 API with code execution
+pyautogen>=0.2.30
+
+# LLM + Search
+langchain-tavily>=0.1.0
+openai>=1.0.0
+
+# Data science (for agent-written code execution)
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+
+# Utilities
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# UI
+streamlit>=1.30.0
+
+# ── .env required: ────────────────────────────────────────────────
+#   OPENAI_API_KEY=sk-...
+#   TAVILY_API_KEY=tvly-...           (optional — contamination news)
+#   OPENWEATHER_API_KEY=...           (optional — live monsoon data)
+#
+# ── Real data bundled: ───────────────────────────────────────────
+#   data/cgwb_groundwater_2024.csv — 15,368 stations, 35 districts, 15 states
+#   Matches the structure of the CGWB Annual Groundwater Quality Report 2024
+#   BIS safe limits (IS 10500:2012) used for breach detection
+#
+#   PRODUCTION NOTE for students:
+#   In a real Jal Shakti deployment, DataIngestionAgent connects to the
+#   live India-WRIS API (indiawris.gov.in). For the classroom, we use the
+#   same real CGWB 2024 data bundled as CSV — same logic, same architecture,
+#   same conclusions. The only difference is where the data stream originates.
+#
+# ── Run: ─────────────────────────────────────────────────────────
+#   python groundwater_agent.py
+#   python groundwater_agent.py --district Nalgonda      (fluoride, geogenic)
+#   python groundwater_agent.py --district Murshidabad   (arsenic, geogenic)
+#   python groundwater_agent.py --district Bathinda      (uranium, Punjab)
+#   python groundwater_agent.py --district Guntur        (nitrate, anthropogenic)
+#   streamlit run groundwater_app.py
+#
+# ── What happens (LIVE CODE EXECUTION): ──────────────────────────
+#   1. DataIngestionAgent     — summarises district data
+#   2. AnomalyDetectionAgent  — WRITES Python code → CodeExecutor RUNS it
+#                               (pandas analysis + IsolationForest on real data)
+#   3. SourceTracerAgent      — geogenic vs anthropogenic attribution
+#   4. PredictionAgent        — WRITES Python code → CodeExecutor RUNS it
+#                               (seasonal projection, population at risk)
+#   5. PolicyBriefAgent       — actionable District Collector brief
+#   GroupChatManager dynamically selects each next speaker.

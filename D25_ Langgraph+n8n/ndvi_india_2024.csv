@@ -1,0 +1,521 @@
+date,district,state,primary_crop,ndvi,ndvi_status,source,year
+2024-06-01,Vidarbha,Maharashtra,cotton,0.398,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-08,Vidarbha,Maharashtra,cotton,0.38,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-15,Vidarbha,Maharashtra,cotton,0.386,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-22,Vidarbha,Maharashtra,cotton,0.432,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-29,Vidarbha,Maharashtra,cotton,0.4,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-06,Vidarbha,Maharashtra,cotton,0.432,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-13,Vidarbha,Maharashtra,cotton,0.448,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-20,Vidarbha,Maharashtra,cotton,0.462,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-27,Vidarbha,Maharashtra,cotton,0.445,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-03,Vidarbha,Maharashtra,cotton,0.218,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-10,Vidarbha,Maharashtra,cotton,0.213,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-17,Vidarbha,Maharashtra,cotton,0.236,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-24,Vidarbha,Maharashtra,cotton,0.249,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-31,Vidarbha,Maharashtra,cotton,0.237,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-07,Vidarbha,Maharashtra,cotton,0.499,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-14,Vidarbha,Maharashtra,cotton,0.474,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-21,Vidarbha,Maharashtra,cotton,0.504,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-28,Vidarbha,Maharashtra,cotton,0.479,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-05,Vidarbha,Maharashtra,cotton,0.448,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-12,Vidarbha,Maharashtra,cotton,0.437,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-19,Vidarbha,Maharashtra,cotton,0.419,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-26,Vidarbha,Maharashtra,cotton,0.416,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-02,Vidarbha,Maharashtra,cotton,0.427,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-09,Vidarbha,Maharashtra,cotton,0.409,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-16,Vidarbha,Maharashtra,cotton,0.414,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-23,Vidarbha,Maharashtra,cotton,0.365,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-01,Marathwada,Maharashtra,soybean,0.34,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-08,Marathwada,Maharashtra,soybean,0.361,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-15,Marathwada,Maharashtra,soybean,0.359,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-22,Marathwada,Maharashtra,soybean,0.372,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-29,Marathwada,Maharashtra,soybean,0.39,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-06,Marathwada,Maharashtra,soybean,0.357,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-13,Marathwada,Maharashtra,soybean,0.392,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-20,Marathwada,Maharashtra,soybean,0.381,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-27,Marathwada,Maharashtra,soybean,0.435,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-03,Marathwada,Maharashtra,soybean,0.167,CRITICAL,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-10,Marathwada,Maharashtra,soybean,0.205,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-17,Marathwada,Maharashtra,soybean,0.179,CRITICAL,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-24,Marathwada,Maharashtra,soybean,0.212,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-31,Marathwada,Maharashtra,soybean,0.265,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-07,Marathwada,Maharashtra,soybean,0.483,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-14,Marathwada,Maharashtra,soybean,0.482,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-21,Marathwada,Maharashtra,soybean,0.445,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-28,Marathwada,Maharashtra,soybean,0.414,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-05,Marathwada,Maharashtra,soybean,0.417,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-12,Marathwada,Maharashtra,soybean,0.42,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-19,Marathwada,Maharashtra,soybean,0.41,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-26,Marathwada,Maharashtra,soybean,0.375,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-02,Marathwada,Maharashtra,soybean,0.396,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-09,Marathwada,Maharashtra,soybean,0.329,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-16,Marathwada,Maharashtra,soybean,0.344,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-23,Marathwada,Maharashtra,soybean,0.305,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-01,Nashik,Maharashtra,onion,0.441,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-08,Nashik,Maharashtra,onion,0.495,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-15,Nashik,Maharashtra,onion,0.458,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-22,Nashik,Maharashtra,onion,0.525,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-29,Nashik,Maharashtra,onion,0.536,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-06,Nashik,Maharashtra,onion,0.538,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-13,Nashik,Maharashtra,onion,0.516,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-20,Nashik,Maharashtra,onion,0.556,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-27,Nashik,Maharashtra,onion,0.585,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-03,Nashik,Maharashtra,onion,0.564,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-10,Nashik,Maharashtra,onion,0.592,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-17,Nashik,Maharashtra,onion,0.595,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-24,Nashik,Maharashtra,onion,0.655,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-31,Nashik,Maharashtra,onion,0.675,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-07,Nashik,Maharashtra,onion,0.66,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-14,Nashik,Maharashtra,onion,0.634,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-21,Nashik,Maharashtra,onion,0.608,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-28,Nashik,Maharashtra,onion,0.562,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-05,Nashik,Maharashtra,onion,0.572,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-12,Nashik,Maharashtra,onion,0.573,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-19,Nashik,Maharashtra,onion,0.558,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-26,Nashik,Maharashtra,onion,0.499,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-02,Nashik,Maharashtra,onion,0.482,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-09,Nashik,Maharashtra,onion,0.471,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-16,Nashik,Maharashtra,onion,0.506,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-23,Nashik,Maharashtra,onion,0.442,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-01,Guntur,Andhra Pradesh,chilli,0.413,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-08,Guntur,Andhra Pradesh,chilli,0.434,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-15,Guntur,Andhra Pradesh,chilli,0.474,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-22,Guntur,Andhra Pradesh,chilli,0.444,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-29,Guntur,Andhra Pradesh,chilli,0.467,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-06,Guntur,Andhra Pradesh,chilli,0.513,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-13,Guntur,Andhra Pradesh,chilli,0.487,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-20,Guntur,Andhra Pradesh,chilli,0.508,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-27,Guntur,Andhra Pradesh,chilli,0.515,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-03,Guntur,Andhra Pradesh,chilli,0.586,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-10,Guntur,Andhra Pradesh,chilli,0.558,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-17,Guntur,Andhra Pradesh,chilli,0.589,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-24,Guntur,Andhra Pradesh,chilli,0.597,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-31,Guntur,Andhra Pradesh,chilli,0.649,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-07,Guntur,Andhra Pradesh,chilli,0.617,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-14,Guntur,Andhra Pradesh,chilli,0.595,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-21,Guntur,Andhra Pradesh,chilli,0.573,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-28,Guntur,Andhra Pradesh,chilli,0.545,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-05,Guntur,Andhra Pradesh,chilli,0.563,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-12,Guntur,Andhra Pradesh,chilli,0.504,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-19,Guntur,Andhra Pradesh,chilli,0.52,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-26,Guntur,Andhra Pradesh,chilli,0.485,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-02,Guntur,Andhra Pradesh,chilli,0.468,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-09,Guntur,Andhra Pradesh,chilli,0.463,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-16,Guntur,Andhra Pradesh,chilli,0.432,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-23,Guntur,Andhra Pradesh,chilli,0.441,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-01,Krishna,Andhra Pradesh,rice,0.524,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-08,Krishna,Andhra Pradesh,rice,0.534,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-15,Krishna,Andhra Pradesh,rice,0.555,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-22,Krishna,Andhra Pradesh,rice,0.565,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-29,Krishna,Andhra Pradesh,rice,0.625,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-06,Krishna,Andhra Pradesh,rice,0.616,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-13,Krishna,Andhra Pradesh,rice,0.639,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-20,Krishna,Andhra Pradesh,rice,0.658,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-27,Krishna,Andhra Pradesh,rice,0.635,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-03,Krishna,Andhra Pradesh,rice,0.695,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-10,Krishna,Andhra Pradesh,rice,0.674,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-17,Krishna,Andhra Pradesh,rice,0.691,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-24,Krishna,Andhra Pradesh,rice,0.706,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-31,Krishna,Andhra Pradesh,rice,0.732,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-07,Krishna,Andhra Pradesh,rice,0.723,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-14,Krishna,Andhra Pradesh,rice,0.675,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-21,Krishna,Andhra Pradesh,rice,0.7,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-28,Krishna,Andhra Pradesh,rice,0.663,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-05,Krishna,Andhra Pradesh,rice,0.64,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-12,Krishna,Andhra Pradesh,rice,0.663,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-19,Krishna,Andhra Pradesh,rice,0.651,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-26,Krishna,Andhra Pradesh,rice,0.637,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-02,Krishna,Andhra Pradesh,rice,0.592,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-09,Krishna,Andhra Pradesh,rice,0.614,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-16,Krishna,Andhra Pradesh,rice,0.593,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-23,Krishna,Andhra Pradesh,rice,0.591,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-01,Warangal,Telangana,cotton,0.375,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-08,Warangal,Telangana,cotton,0.404,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-15,Warangal,Telangana,cotton,0.386,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-22,Warangal,Telangana,cotton,0.416,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-29,Warangal,Telangana,cotton,0.432,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-06,Warangal,Telangana,cotton,0.431,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-13,Warangal,Telangana,cotton,0.443,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-20,Warangal,Telangana,cotton,0.451,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-27,Warangal,Telangana,cotton,0.493,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-03,Warangal,Telangana,cotton,0.477,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-10,Warangal,Telangana,cotton,0.513,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-17,Warangal,Telangana,cotton,0.516,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-24,Warangal,Telangana,cotton,0.539,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-31,Warangal,Telangana,cotton,0.529,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-07,Warangal,Telangana,cotton,0.501,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-14,Warangal,Telangana,cotton,0.523,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-21,Warangal,Telangana,cotton,0.477,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-28,Warangal,Telangana,cotton,0.476,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-05,Warangal,Telangana,cotton,0.488,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-12,Warangal,Telangana,cotton,0.43,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-19,Warangal,Telangana,cotton,0.468,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-26,Warangal,Telangana,cotton,0.435,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-02,Warangal,Telangana,cotton,0.419,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-09,Warangal,Telangana,cotton,0.412,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-16,Warangal,Telangana,cotton,0.361,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-23,Warangal,Telangana,cotton,0.345,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-01,Nalgonda,Telangana,rice,0.413,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-08,Nalgonda,Telangana,rice,0.419,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-15,Nalgonda,Telangana,rice,0.436,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-22,Nalgonda,Telangana,rice,0.461,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-29,Nalgonda,Telangana,rice,0.442,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-06,Nalgonda,Telangana,rice,0.449,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-13,Nalgonda,Telangana,rice,0.511,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-20,Nalgonda,Telangana,rice,0.471,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-27,Nalgonda,Telangana,rice,0.512,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-03,Nalgonda,Telangana,rice,0.532,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-10,Nalgonda,Telangana,rice,0.566,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-17,Nalgonda,Telangana,rice,0.528,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-24,Nalgonda,Telangana,rice,0.578,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-31,Nalgonda,Telangana,rice,0.555,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-07,Nalgonda,Telangana,rice,0.563,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-14,Nalgonda,Telangana,rice,0.56,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-21,Nalgonda,Telangana,rice,0.559,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-28,Nalgonda,Telangana,rice,0.497,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-05,Nalgonda,Telangana,rice,0.526,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-12,Nalgonda,Telangana,rice,0.476,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-19,Nalgonda,Telangana,rice,0.477,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-26,Nalgonda,Telangana,rice,0.498,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-02,Nalgonda,Telangana,rice,0.476,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-09,Nalgonda,Telangana,rice,0.416,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-16,Nalgonda,Telangana,rice,0.398,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-23,Nalgonda,Telangana,rice,0.386,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-01,Medak,Telangana,maize,0.397,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-08,Medak,Telangana,maize,0.365,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-15,Medak,Telangana,maize,0.423,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-22,Medak,Telangana,maize,0.438,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-29,Medak,Telangana,maize,0.451,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-06,Medak,Telangana,maize,0.472,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-13,Medak,Telangana,maize,0.466,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-20,Medak,Telangana,maize,0.491,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-27,Medak,Telangana,maize,0.487,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-03,Medak,Telangana,maize,0.508,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-10,Medak,Telangana,maize,0.485,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-17,Medak,Telangana,maize,0.527,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-24,Medak,Telangana,maize,0.566,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-31,Medak,Telangana,maize,0.543,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-07,Medak,Telangana,maize,0.55,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-14,Medak,Telangana,maize,0.505,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-21,Medak,Telangana,maize,0.51,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-28,Medak,Telangana,maize,0.5,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-05,Medak,Telangana,maize,0.501,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-12,Medak,Telangana,maize,0.461,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-19,Medak,Telangana,maize,0.457,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-26,Medak,Telangana,maize,0.427,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-02,Medak,Telangana,maize,0.437,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-09,Medak,Telangana,maize,0.446,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-16,Medak,Telangana,maize,0.399,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-23,Medak,Telangana,maize,0.403,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-01,Raichur,Karnataka,rice,0.443,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-08,Raichur,Karnataka,rice,0.434,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-15,Raichur,Karnataka,rice,0.476,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-22,Raichur,Karnataka,rice,0.46,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-29,Raichur,Karnataka,rice,0.496,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-06,Raichur,Karnataka,rice,0.531,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-13,Raichur,Karnataka,rice,0.502,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-20,Raichur,Karnataka,rice,0.536,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-27,Raichur,Karnataka,rice,0.529,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-03,Raichur,Karnataka,rice,0.559,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-10,Raichur,Karnataka,rice,0.545,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-17,Raichur,Karnataka,rice,0.575,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-24,Raichur,Karnataka,rice,0.605,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-31,Raichur,Karnataka,rice,0.583,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-07,Raichur,Karnataka,rice,0.579,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-14,Raichur,Karnataka,rice,0.559,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-21,Raichur,Karnataka,rice,0.543,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-28,Raichur,Karnataka,rice,0.561,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-05,Raichur,Karnataka,rice,0.558,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-12,Raichur,Karnataka,rice,0.528,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-19,Raichur,Karnataka,rice,0.511,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-26,Raichur,Karnataka,rice,0.49,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-02,Raichur,Karnataka,rice,0.474,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-09,Raichur,Karnataka,rice,0.503,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-16,Raichur,Karnataka,rice,0.463,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-23,Raichur,Karnataka,rice,0.463,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-01,Bellary,Karnataka,cotton,0.287,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-08,Bellary,Karnataka,cotton,0.293,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-15,Bellary,Karnataka,cotton,0.295,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-22,Bellary,Karnataka,cotton,0.325,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-29,Bellary,Karnataka,cotton,0.344,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-06,Bellary,Karnataka,cotton,0.363,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-13,Bellary,Karnataka,cotton,0.381,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-20,Bellary,Karnataka,cotton,0.398,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-27,Bellary,Karnataka,cotton,0.421,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-03,Bellary,Karnataka,cotton,0.429,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-10,Bellary,Karnataka,cotton,0.304,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-17,Bellary,Karnataka,cotton,0.284,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-24,Bellary,Karnataka,cotton,0.341,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-31,Bellary,Karnataka,cotton,0.314,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-07,Bellary,Karnataka,cotton,0.443,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-14,Bellary,Karnataka,cotton,0.45,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-21,Bellary,Karnataka,cotton,0.395,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-28,Bellary,Karnataka,cotton,0.416,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-05,Bellary,Karnataka,cotton,0.425,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-12,Bellary,Karnataka,cotton,0.382,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-19,Bellary,Karnataka,cotton,0.396,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-26,Bellary,Karnataka,cotton,0.372,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-02,Bellary,Karnataka,cotton,0.32,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-09,Bellary,Karnataka,cotton,0.312,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-16,Bellary,Karnataka,cotton,0.314,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-23,Bellary,Karnataka,cotton,0.341,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-01,Bidar,Karnataka,soybean,0.369,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-08,Bidar,Karnataka,soybean,0.378,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-15,Bidar,Karnataka,soybean,0.406,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-22,Bidar,Karnataka,soybean,0.388,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-29,Bidar,Karnataka,soybean,0.388,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-06,Bidar,Karnataka,soybean,0.418,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-13,Bidar,Karnataka,soybean,0.458,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-20,Bidar,Karnataka,soybean,0.426,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-27,Bidar,Karnataka,soybean,0.458,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-03,Bidar,Karnataka,soybean,0.458,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-10,Bidar,Karnataka,soybean,0.28,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-17,Bidar,Karnataka,soybean,0.336,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-24,Bidar,Karnataka,soybean,0.331,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-31,Bidar,Karnataka,soybean,0.304,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-07,Bidar,Karnataka,soybean,0.513,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-14,Bidar,Karnataka,soybean,0.496,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-21,Bidar,Karnataka,soybean,0.479,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-28,Bidar,Karnataka,soybean,0.453,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-05,Bidar,Karnataka,soybean,0.467,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-12,Bidar,Karnataka,soybean,0.418,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-19,Bidar,Karnataka,soybean,0.46,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-26,Bidar,Karnataka,soybean,0.421,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-02,Bidar,Karnataka,soybean,0.416,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-09,Bidar,Karnataka,soybean,0.392,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-16,Bidar,Karnataka,soybean,0.356,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-23,Bidar,Karnataka,soybean,0.344,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-01,Kurnool,Andhra Pradesh,groundnut,0.344,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-08,Kurnool,Andhra Pradesh,groundnut,0.342,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-15,Kurnool,Andhra Pradesh,groundnut,0.343,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-22,Kurnool,Andhra Pradesh,groundnut,0.371,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-29,Kurnool,Andhra Pradesh,groundnut,0.405,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-06,Kurnool,Andhra Pradesh,groundnut,0.396,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-13,Kurnool,Andhra Pradesh,groundnut,0.41,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-20,Kurnool,Andhra Pradesh,groundnut,0.427,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-27,Kurnool,Andhra Pradesh,groundnut,0.457,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-03,Kurnool,Andhra Pradesh,groundnut,0.42,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-10,Kurnool,Andhra Pradesh,groundnut,0.471,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-17,Kurnool,Andhra Pradesh,groundnut,0.478,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-24,Kurnool,Andhra Pradesh,groundnut,0.5,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-31,Kurnool,Andhra Pradesh,groundnut,0.48,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-07,Kurnool,Andhra Pradesh,groundnut,0.507,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-14,Kurnool,Andhra Pradesh,groundnut,0.491,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-21,Kurnool,Andhra Pradesh,groundnut,0.447,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-28,Kurnool,Andhra Pradesh,groundnut,0.475,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-05,Kurnool,Andhra Pradesh,groundnut,0.408,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-12,Kurnool,Andhra Pradesh,groundnut,0.424,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-19,Kurnool,Andhra Pradesh,groundnut,0.384,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-26,Kurnool,Andhra Pradesh,groundnut,0.377,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-02,Kurnool,Andhra Pradesh,groundnut,0.391,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-09,Kurnool,Andhra Pradesh,groundnut,0.382,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-16,Kurnool,Andhra Pradesh,groundnut,0.355,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-23,Kurnool,Andhra Pradesh,groundnut,0.328,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-01,Chittoor,Andhra Pradesh,tomato,0.483,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-08,Chittoor,Andhra Pradesh,tomato,0.49,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-15,Chittoor,Andhra Pradesh,tomato,0.499,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-22,Chittoor,Andhra Pradesh,tomato,0.514,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-29,Chittoor,Andhra Pradesh,tomato,0.53,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-06,Chittoor,Andhra Pradesh,tomato,0.538,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-13,Chittoor,Andhra Pradesh,tomato,0.536,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-20,Chittoor,Andhra Pradesh,tomato,0.571,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-27,Chittoor,Andhra Pradesh,tomato,0.572,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-03,Chittoor,Andhra Pradesh,tomato,0.615,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-10,Chittoor,Andhra Pradesh,tomato,0.638,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-17,Chittoor,Andhra Pradesh,tomato,0.639,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-24,Chittoor,Andhra Pradesh,tomato,0.627,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-31,Chittoor,Andhra Pradesh,tomato,0.649,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-07,Chittoor,Andhra Pradesh,tomato,0.651,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-14,Chittoor,Andhra Pradesh,tomato,0.608,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-21,Chittoor,Andhra Pradesh,tomato,0.629,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-28,Chittoor,Andhra Pradesh,tomato,0.57,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-05,Chittoor,Andhra Pradesh,tomato,0.613,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-12,Chittoor,Andhra Pradesh,tomato,0.575,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-19,Chittoor,Andhra Pradesh,tomato,0.575,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-26,Chittoor,Andhra Pradesh,tomato,0.551,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-02,Chittoor,Andhra Pradesh,tomato,0.553,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-09,Chittoor,Andhra Pradesh,tomato,0.515,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-16,Chittoor,Andhra Pradesh,tomato,0.482,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-23,Chittoor,Andhra Pradesh,tomato,0.475,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-01,Prakasam,Andhra Pradesh,tobacco,0.415,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-08,Prakasam,Andhra Pradesh,tobacco,0.442,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-15,Prakasam,Andhra Pradesh,tobacco,0.41,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-22,Prakasam,Andhra Pradesh,tobacco,0.438,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-29,Prakasam,Andhra Pradesh,tobacco,0.469,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-06,Prakasam,Andhra Pradesh,tobacco,0.454,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-13,Prakasam,Andhra Pradesh,tobacco,0.463,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-20,Prakasam,Andhra Pradesh,tobacco,0.507,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-27,Prakasam,Andhra Pradesh,tobacco,0.482,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-03,Prakasam,Andhra Pradesh,tobacco,0.508,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-10,Prakasam,Andhra Pradesh,tobacco,0.536,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-17,Prakasam,Andhra Pradesh,tobacco,0.544,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-24,Prakasam,Andhra Pradesh,tobacco,0.584,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-31,Prakasam,Andhra Pradesh,tobacco,0.569,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-07,Prakasam,Andhra Pradesh,tobacco,0.551,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-14,Prakasam,Andhra Pradesh,tobacco,0.525,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-21,Prakasam,Andhra Pradesh,tobacco,0.55,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-28,Prakasam,Andhra Pradesh,tobacco,0.491,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-05,Prakasam,Andhra Pradesh,tobacco,0.476,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-12,Prakasam,Andhra Pradesh,tobacco,0.483,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-19,Prakasam,Andhra Pradesh,tobacco,0.497,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-26,Prakasam,Andhra Pradesh,tobacco,0.451,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-02,Prakasam,Andhra Pradesh,tobacco,0.45,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-09,Prakasam,Andhra Pradesh,tobacco,0.415,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-16,Prakasam,Andhra Pradesh,tobacco,0.413,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-23,Prakasam,Andhra Pradesh,tobacco,0.439,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-01,Nandurbar,Maharashtra,maize,0.302,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-08,Nandurbar,Maharashtra,maize,0.268,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-15,Nandurbar,Maharashtra,maize,0.332,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-22,Nandurbar,Maharashtra,maize,0.315,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-29,Nandurbar,Maharashtra,maize,0.307,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-06,Nandurbar,Maharashtra,maize,0.334,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-13,Nandurbar,Maharashtra,maize,0.382,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-20,Nandurbar,Maharashtra,maize,0.347,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-27,Nandurbar,Maharashtra,maize,0.394,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-03,Nandurbar,Maharashtra,maize,0.224,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-10,Nandurbar,Maharashtra,maize,0.218,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-17,Nandurbar,Maharashtra,maize,0.165,CRITICAL,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-24,Nandurbar,Maharashtra,maize,0.221,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-31,Nandurbar,Maharashtra,maize,0.143,CRITICAL,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-07,Nandurbar,Maharashtra,maize,0.424,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-14,Nandurbar,Maharashtra,maize,0.41,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-21,Nandurbar,Maharashtra,maize,0.417,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-28,Nandurbar,Maharashtra,maize,0.371,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-05,Nandurbar,Maharashtra,maize,0.349,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-12,Nandurbar,Maharashtra,maize,0.376,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-19,Nandurbar,Maharashtra,maize,0.383,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-26,Nandurbar,Maharashtra,maize,0.341,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-02,Nandurbar,Maharashtra,maize,0.34,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-09,Nandurbar,Maharashtra,maize,0.33,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-16,Nandurbar,Maharashtra,maize,0.315,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-23,Nandurbar,Maharashtra,maize,0.31,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-01,Yavatmal,Maharashtra,cotton,0.312,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-08,Yavatmal,Maharashtra,cotton,0.365,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-15,Yavatmal,Maharashtra,cotton,0.361,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-22,Yavatmal,Maharashtra,cotton,0.37,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-29,Yavatmal,Maharashtra,cotton,0.407,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-06,Yavatmal,Maharashtra,cotton,0.379,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-13,Yavatmal,Maharashtra,cotton,0.439,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-20,Yavatmal,Maharashtra,cotton,0.445,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-27,Yavatmal,Maharashtra,cotton,0.459,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-03,Yavatmal,Maharashtra,cotton,0.476,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-10,Yavatmal,Maharashtra,cotton,0.288,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-17,Yavatmal,Maharashtra,cotton,0.339,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-24,Yavatmal,Maharashtra,cotton,0.306,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-31,Yavatmal,Maharashtra,cotton,0.308,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-07,Yavatmal,Maharashtra,cotton,0.488,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-14,Yavatmal,Maharashtra,cotton,0.447,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-21,Yavatmal,Maharashtra,cotton,0.452,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-28,Yavatmal,Maharashtra,cotton,0.427,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-05,Yavatmal,Maharashtra,cotton,0.425,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-12,Yavatmal,Maharashtra,cotton,0.404,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-19,Yavatmal,Maharashtra,cotton,0.425,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-26,Yavatmal,Maharashtra,cotton,0.403,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-02,Yavatmal,Maharashtra,cotton,0.406,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-09,Yavatmal,Maharashtra,cotton,0.396,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-16,Yavatmal,Maharashtra,cotton,0.377,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-23,Yavatmal,Maharashtra,cotton,0.359,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-01,Osmanabad,Maharashtra,soybean,0.301,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-08,Osmanabad,Maharashtra,soybean,0.329,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-15,Osmanabad,Maharashtra,soybean,0.321,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-22,Osmanabad,Maharashtra,soybean,0.33,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-29,Osmanabad,Maharashtra,soybean,0.343,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-06,Osmanabad,Maharashtra,soybean,0.333,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-13,Osmanabad,Maharashtra,soybean,0.356,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-20,Osmanabad,Maharashtra,soybean,0.393,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-27,Osmanabad,Maharashtra,soybean,0.392,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-03,Osmanabad,Maharashtra,soybean,0.149,CRITICAL,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-10,Osmanabad,Maharashtra,soybean,0.182,CRITICAL,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-17,Osmanabad,Maharashtra,soybean,0.203,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-24,Osmanabad,Maharashtra,soybean,0.231,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-31,Osmanabad,Maharashtra,soybean,0.199,CRITICAL,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-07,Osmanabad,Maharashtra,soybean,0.475,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-14,Osmanabad,Maharashtra,soybean,0.433,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-21,Osmanabad,Maharashtra,soybean,0.401,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-28,Osmanabad,Maharashtra,soybean,0.385,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-05,Osmanabad,Maharashtra,soybean,0.372,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-12,Osmanabad,Maharashtra,soybean,0.356,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-19,Osmanabad,Maharashtra,soybean,0.39,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-26,Osmanabad,Maharashtra,soybean,0.379,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-02,Osmanabad,Maharashtra,soybean,0.335,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-09,Osmanabad,Maharashtra,soybean,0.325,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-16,Osmanabad,Maharashtra,soybean,0.349,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-23,Osmanabad,Maharashtra,soybean,0.296,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-01,Latur,Maharashtra,tur dal,0.344,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-08,Latur,Maharashtra,tur dal,0.352,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-15,Latur,Maharashtra,tur dal,0.339,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-22,Latur,Maharashtra,tur dal,0.354,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-29,Latur,Maharashtra,tur dal,0.363,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-06,Latur,Maharashtra,tur dal,0.373,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-13,Latur,Maharashtra,tur dal,0.406,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-20,Latur,Maharashtra,tur dal,0.417,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-27,Latur,Maharashtra,tur dal,0.448,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-03,Latur,Maharashtra,tur dal,0.148,CRITICAL,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-10,Latur,Maharashtra,tur dal,0.212,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-17,Latur,Maharashtra,tur dal,0.255,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-24,Latur,Maharashtra,tur dal,0.187,CRITICAL,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-31,Latur,Maharashtra,tur dal,0.182,CRITICAL,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-07,Latur,Maharashtra,tur dal,0.442,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-14,Latur,Maharashtra,tur dal,0.427,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-21,Latur,Maharashtra,tur dal,0.439,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-28,Latur,Maharashtra,tur dal,0.453,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-05,Latur,Maharashtra,tur dal,0.406,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-12,Latur,Maharashtra,tur dal,0.378,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-19,Latur,Maharashtra,tur dal,0.405,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-26,Latur,Maharashtra,tur dal,0.368,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-02,Latur,Maharashtra,tur dal,0.344,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-09,Latur,Maharashtra,tur dal,0.339,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-16,Latur,Maharashtra,tur dal,0.368,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-23,Latur,Maharashtra,tur dal,0.356,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-01,Jalna,Maharashtra,cotton,0.31,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-08,Jalna,Maharashtra,cotton,0.321,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-15,Jalna,Maharashtra,cotton,0.346,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-22,Jalna,Maharashtra,cotton,0.338,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-29,Jalna,Maharashtra,cotton,0.352,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-06,Jalna,Maharashtra,cotton,0.388,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-13,Jalna,Maharashtra,cotton,0.394,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-20,Jalna,Maharashtra,cotton,0.419,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-27,Jalna,Maharashtra,cotton,0.413,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-03,Jalna,Maharashtra,cotton,0.44,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-10,Jalna,Maharashtra,cotton,0.453,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-17,Jalna,Maharashtra,cotton,0.43,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-24,Jalna,Maharashtra,cotton,0.466,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-31,Jalna,Maharashtra,cotton,0.473,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-07,Jalna,Maharashtra,cotton,0.437,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-14,Jalna,Maharashtra,cotton,0.429,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-21,Jalna,Maharashtra,cotton,0.427,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-28,Jalna,Maharashtra,cotton,0.448,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-05,Jalna,Maharashtra,cotton,0.381,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-12,Jalna,Maharashtra,cotton,0.424,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-19,Jalna,Maharashtra,cotton,0.411,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-26,Jalna,Maharashtra,cotton,0.366,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-02,Jalna,Maharashtra,cotton,0.367,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-09,Jalna,Maharashtra,cotton,0.335,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-16,Jalna,Maharashtra,cotton,0.307,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-23,Jalna,Maharashtra,cotton,0.294,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-01,Aurangabad,Maharashtra,soybean,0.364,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-08,Aurangabad,Maharashtra,soybean,0.347,STRESS,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-15,Aurangabad,Maharashtra,soybean,0.377,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-22,Aurangabad,Maharashtra,soybean,0.376,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-06-29,Aurangabad,Maharashtra,soybean,0.373,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-06,Aurangabad,Maharashtra,soybean,0.409,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-13,Aurangabad,Maharashtra,soybean,0.426,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-20,Aurangabad,Maharashtra,soybean,0.469,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-07-27,Aurangabad,Maharashtra,soybean,0.455,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-03,Aurangabad,Maharashtra,soybean,0.496,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-10,Aurangabad,Maharashtra,soybean,0.475,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-17,Aurangabad,Maharashtra,soybean,0.514,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-24,Aurangabad,Maharashtra,soybean,0.508,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-08-31,Aurangabad,Maharashtra,soybean,0.491,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-07,Aurangabad,Maharashtra,soybean,0.532,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-14,Aurangabad,Maharashtra,soybean,0.505,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-21,Aurangabad,Maharashtra,soybean,0.485,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-09-28,Aurangabad,Maharashtra,soybean,0.464,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-05,Aurangabad,Maharashtra,soybean,0.425,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-12,Aurangabad,Maharashtra,soybean,0.464,HEALTHY,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-19,Aurangabad,Maharashtra,soybean,0.402,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-10-26,Aurangabad,Maharashtra,soybean,0.392,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-02,Aurangabad,Maharashtra,soybean,0.419,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-09,Aurangabad,Maharashtra,soybean,0.377,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-16,Aurangabad,Maharashtra,soybean,0.366,MODERATE,MODIS MOD13Q1 (synthetic — real range),2024
+2024-11-23,Aurangabad,Maharashtra,soybean,0.349,STRESS,MODIS MOD13Q1 (synthetic — real range),2024

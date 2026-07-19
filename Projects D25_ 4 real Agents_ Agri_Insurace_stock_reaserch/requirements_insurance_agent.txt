@@ -1,0 +1,53 @@
+# Insurance Claim Investigation Agent — Requirements
+# pip install -r requirements_insurance_agent.txt
+
+# Core agent frameworks
+openai-agents>=0.1.0
+langgraph>=0.2.0
+langchain-openai>=0.2.0
+langchain-tavily>=0.1.0
+langchain-core>=0.3.0
+python-dotenv>=1.0.0
+
+# Data science + ML
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+shap>=0.44.0             # optional but recommended for SHAP explanations
+
+# Dataset download
+kaggle>=1.6.0            # optional — for real Kaggle dataset download
+
+# UI
+streamlit>=1.30.0
+
+# ── .env file needed: ─────────────────────────────────────────────
+#   OPENAI_API_KEY=sk-...
+#   TAVILY_API_KEY=tvly-...        (free at https://tavily.com)
+#   KAGGLE_USERNAME=...            (optional — from Kaggle Account page)
+#   KAGGLE_KEY=...                 (optional — from Kaggle Account page)
+#   LANGCHAIN_API_KEY=ls_...       (optional — for LangSmith tracing)
+#
+# ── Kaggle dataset: ───────────────────────────────────────────────
+#   Dataset: buntyshah/auto-insurance-claims-data
+#   15K real auto insurance claims, 40 columns, fraud_reported label
+#   Without Kaggle keys: uses a synthetic 1000-claim, 40-column dataset
+#   with the same schema and ~15% fraud rate
+#
+# ── Run: ──────────────────────────────────────────────────────────
+#   python insurance_claim_agent.py                   # 3 sample claims
+#   python insurance_claim_agent.py --claim CLM-5001  # specific claim
+#   python insurance_claim_agent.py --auto-approve     # no interactive HITL
+#   AUTO_APPROVE=1 python insurance_claim_agent.py     # env var equivalent
+#   streamlit run insurance_app.py                    # Streamlit UI
+#
+# ── What happens per investigation: ──────────────────────────────
+#   1. OrchestratorAgent generates explicit investigation plan (D17 Planning)
+#   2. DataIngestAgent fetches + validates claim from SQLite
+#   3. FraudScorerAgent runs IsolationForest + 8 rule checks + SHAP
+#   4. PolicyMatcherAgent checks coverage, deductible, exclusions
+#   5. MarketContextAgent searches live fraud news (Tavily)
+#   6. CriticAgent independently re-scores + challenges primary (D17 Reflection)
+#   7. EvidencePackagerAgent assembles structured case file
+#   8. LangGraph routes to AUTO / ADJUSTER / COMMITTEE HITL tier (D18)
+#   9. Human decision → SQLite updated → investigation report saved

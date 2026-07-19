@@ -1,0 +1,35 @@
+# evals/ requirements — D27/D28 evaluation frameworks
+
+# Custom metrics (no LLM needed — always works)
+# (uses standard library only: json, dataclasses, re, pathlib)
+
+# RAGAS — RAG evaluation metrics
+ragas>=0.1.0
+datasets>=2.14.0
+langchain-openai>=0.1.0
+
+# DeepEval — LLM unit tests + CI gate
+deepeval>=0.21.0
+
+# Shared
+openai>=1.0.0
+python-dotenv>=1.0.0
+
+# For eval_runner HTML report generation (optional)
+jinja2>=3.1.0
+plotly>=5.18.0
+
+# USAGE:
+#   pip install -r evals/requirements_evals.txt
+#
+# COST ESTIMATES:
+#   Custom metrics:  $0.00 (no LLM calls)
+#   RAGAS (1 scenario): ~$0.01 (4 GPT-4o-mini calls)
+#   RAGAS (all 10):     ~$0.10
+#   DeepEval (1 test):  ~$0.005
+#   Full eval run:      ~$0.20 total
+#
+# CI RECOMMENDATION:
+#   Every commit:  pytest evals/ -k "not ragas and not deepeval"  (custom only)
+#   Every PR:      deepeval test run evals/deepeval_tests.py       (LLM gates)
+#   Nightly:       python evals/eval_runner.py --all --ragas      (full RAGAS)

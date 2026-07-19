@@ -1,0 +1,98 @@
+# ============================================================
+#  MULTIMODAL ADVANCED RAG — REQUIREMENTS
+#  Python 3.11 or 3.12 ONLY (NOT 3.13/3.14)
+#  Install: pip install -r requirements_multimodal.txt
+# ============================================================
+
+# ── Core ──────────────────────────────────────────────────────
+openai>=1.30.0,<2.0.0
+python-dotenv>=1.0.0,<2.0.0
+certifi>=2024.0.0
+requests>=2.31.0,<3.0.0
+pydantic>=2.0.0,<3.0.0
+
+# ── LangChain (used by retrieval.py) ─────────────────────────
+langchain>=0.3.0,<0.4.0
+langchain-openai>=0.2.0,<0.3.0
+langchain-community>=0.3.0,<0.4.0
+langchain-text-splitters>=0.3.0,<0.4.0
+
+# ── Vector DB ─────────────────────────────────────────────────
+weaviate-client>=3.26.0,<4.0.0          # pip install weaviate-client
+chromadb>=0.5.0,<1.0.0                  # fallback if Weaviate unavailable
+
+# ── PDF ───────────────────────────────────────────────────────
+pdfplumber>=0.10.0,<1.0.0
+pypdf>=4.0.0,<5.0.0
+pdf2image>=1.16.0,<2.0.0                # needs poppler: choco install poppler (Windows)
+pytesseract>=0.3.10,<1.0.0              # needs Tesseract OCR installed separately
+
+# ── Images ────────────────────────────────────────────────────
+Pillow>=10.0.0,<12.0.0
+opencv-python>=4.9.0,<5.0.0
+numpy>=1.26.0,<3.0.0
+
+# ── Audio ─────────────────────────────────────────────────────
+openai-whisper>=20231117                # local Whisper (large model download)
+soundfile>=0.12.0,<1.0.0
+noisereduce>=3.0.0,<4.0.0               # audio denoising
+librosa>=0.10.0,<1.0.0
+
+# ── Video ─────────────────────────────────────────────────────
+# ffmpeg: choco install ffmpeg (Windows) — external binary, not a pip package
+
+# ── CLIP (visual embeddings) ──────────────────────────────────
+git+https://github.com/openai/CLIP.git  # pip install git+https://github.com/openai/CLIP.git
+torch>=2.0.0                            # CPU version: pip install torch --index-url https://download.pytorch.org/whl/cpu
+
+# ── Structured data ───────────────────────────────────────────
+pandas>=2.0.0,<3.0.0
+openpyxl>=3.1.0,<4.0.0
+pyyaml>=6.0.0,<7.0.0
+lxml>=5.0.0,<6.0.0
+beautifulsoup4>=4.12.0,<5.0.0
+sqlparse>=0.5.0,<1.0.0
+
+# ── Office ────────────────────────────────────────────────────
+python-pptx>=0.6.21,<1.0.0
+
+# ── Code parsing ──────────────────────────────────────────────
+# tree-sitter is optional — Python AST is used for Python files
+
+# ── Streamlit ─────────────────────────────────────────────────
+streamlit>=1.30.0,<2.0.0
+
+# ── Evaluation ────────────────────────────────────────────────
+ragas>=0.1.0,<0.2.0
+datasets>=2.14.0,<3.0.0
+deepeval>=1.0.0,<2.0.0
+
+# ── ReRanking ─────────────────────────────────────────────────
+cohere>=5.0.0,<6.0.0                    # optional: COHERE_API_KEY in .env
+
+# ─────────────────────────────────────────────────────────────
+# ENVIRONMENT VARIABLES (.env)
+# ─────────────────────────────────────────────────────────────
+# OPENAI_API_KEY=sk-...           REQUIRED
+# WEAVIATE_URL=http://localhost:8080  (default; or WCS URL)
+# WEAVIATE_API_KEY=...            (only for Weaviate Cloud)
+# COHERE_API_KEY=...              (optional — ReRanking)
+# LANGCHAIN_API_KEY=...           (optional — LangSmith tracing)
+#
+# ─────────────────────────────────────────────────────────────
+# EXTERNAL BINARIES (Windows — install with Chocolatey)
+# ─────────────────────────────────────────────────────────────
+# choco install ffmpeg             (video/audio extraction)
+# choco install poppler            (PDF→image for scanned PDFs)
+# choco install tesseract          (OCR for images + scanned PDFs)
+# Tesseract path: add to PATH or set in .env:
+# TESSERACT_CMD=C:\Program Files\Tesseract-OCR\tesseract.exe
+#
+# ─────────────────────────────────────────────────────────────
+# WEAVIATE DOCKER (local, free)
+# ─────────────────────────────────────────────────────────────
+# docker run -d -p 8080:8080 -p 50051:50051 \
+#   -e QUERY_DEFAULTS_VECTORIZER=none \
+#   semitechnologies/weaviate:latest
+#
+# Or without Docker: system auto-falls back to ChromaDB.

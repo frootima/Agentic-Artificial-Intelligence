@@ -1,0 +1,20 @@
+2025-11-01 08:02:00 | INFO     | RAGPipeline       | RAG pipeline started
+2025-11-01 08:03:00 | INFO     | RAGPipeline       | Loading HR analytics collection: 1470 records
+2025-11-01 08:06:00 | INFO     | RAGPipeline       | ChromaDB connection established at ./ultimate_pdf_vectordb
+2025-11-01 08:11:00 | INFO     | RAGPipeline       | WebBaseLoader fetching: https://en.wikipedia.org/wiki/Employee_retention
+2025-11-01 08:13:00 | INFO     | RAGPipeline       | Ingested 240 chunks from web_reference collection
+2025-11-01 08:15:00 | WARNING  | RAGPipeline       | LangSmith client rate limit approached: 95% of quota used
+2025-11-01 08:18:00 | INFO     | RAGPipeline       | Query: What is the attrition rate? | technique=simple | latency=2.1s
+2025-11-01 08:21:00 | INFO     | RAGPipeline       | RAGAS faithfulness=0.92 answer_relevancy=0.88 context_precision=0.85
+2025-11-01 08:26:00 | ERROR    | RAGPipeline       | ChromaDB HNSW segment reader: Nothing found on disk for collection hr_analytics_v1
+2025-11-01 08:27:00 | ERROR    | RAGPipeline       | Traceback (most recent call last): File 'retrieval.py', line 94, in search_chroma
+2025-11-01 08:32:00 | ERROR    | RAGPipeline       | chromadb.errors.InternalError: Error creating hnsw segment reader
+2025-11-01 08:35:00 | WARNING  | RAGPipeline       | Falling back to similarity_search after MMR failure
+2025-11-01 08:38:00 | INFO     | RAGPipeline       | Retry successful: retrieved 3 chunks from hr_policy collection
+2025-11-01 08:39:00 | INFO     | RAGPipeline       | Query: Compare attrition by department | technique=mmr+multiquery | latency=8.4s
+2025-11-01 08:44:00 | ERROR    | RAGPipeline       | OpenAI API timeout after 30s for embedding batch 47/52
+2025-11-01 08:46:00 | INFO     | RAGPipeline       | Retrying batch 47 with exponential backoff: 2s
+2025-11-01 08:48:00 | INFO     | RAGPipeline       | Embedding batch 47 completed on retry
+2025-11-01 08:51:00 | WARNING  | RAGPipeline       | Cohere reranking skipped: COHERE_API_KEY not set in environment
+2025-11-01 08:54:00 | INFO     | RAGPipeline       | Observability metrics saved to observability_metrics.json
+2025-11-01 08:57:00 | INFO     | RAGPipeline       | Total session: 8 queries | 3498 tokens | Rs.0.0436 | avg_latency=7.33s

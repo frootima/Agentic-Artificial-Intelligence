@@ -1,0 +1,43 @@
+{
+  "company": "TechCorp India",
+  "year": 2025,
+  "hr_summary": {
+    "total_employees": 1470,
+    "attrition_rate_pct": 16.2,
+    "highest_attrition_dept": "Sales",
+    "avg_monthly_income_inr": 67400,
+    "overtime_employees_pct": 28.5
+  },
+  "departments": [
+    {
+      "name": "Sales",
+      "headcount": 420,
+      "attrition_pct": 22.1,
+      "avg_salary": 58000
+    },
+    {
+      "name": "R&D",
+      "headcount": 680,
+      "attrition_pct": 11.4,
+      "avg_salary": 82000
+    },
+    {
+      "name": "HR",
+      "headcount": 120,
+      "attrition_pct": 14.8,
+      "avg_salary": 61000
+    },
+    {
+      "name": "Support",
+      "headcount": 250,
+      "attrition_pct": 18.6,
+      "avg_salary": 52000
+    }
+  ],
+  "retention_initiatives": [
+    "Quarterly manager check-ins for at-risk employees",
+    "Learning & development budget of INR 25,000 per employee per year",
+    "WFH policy: 3 days per week after 6-month probation",
+    "Annual salary revision tied to performance rating"
+  ]
+}

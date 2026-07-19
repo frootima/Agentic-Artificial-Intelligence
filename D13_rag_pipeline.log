@@ -1,0 +1,19 @@
+2026-06-16 08:51:18,216 | INFO    | TechCorpRAG    | TRACE 945794fb START | Q: What is the employee attrition rate?
+2026-06-16 08:51:18,267 | INFO    | TechCorpRAG    | TRACE 945794fb STEP  | router_classify           0.08s  tokens=45  Rs.0.0003
+2026-06-16 08:51:18,318 | INFO    | TechCorpRAG    | TRACE 945794fb STEP  | embed_question            0.12s  tokens=12  Rs.0.0001
+2026-06-16 08:51:18,370 | INFO    | TechCorpRAG    | TRACE 945794fb STEP  | vector_search             0.09s  tokens=0  Rs.0.0000
+2026-06-16 08:51:18,425 | INFO    | TechCorpRAG    | TRACE 945794fb STEP  | llm_generate              1.30s  tokens=180  Rs.0.0022
+2026-06-16 08:51:18,427 | INFO    | TechCorpRAG    | TRACE 945794fb END   | 0.21s  Rs.0.0026  sources=['HR Analytics']
+2026-06-16 08:51:18,432 | INFO    | TechCorpRAG    | TRACE 2200658b START | Q: Compare salary across job roles
+2026-06-16 08:51:18,486 | INFO    | TechCorpRAG    | TRACE 2200658b STEP  | router_classify           0.08s  tokens=45  Rs.0.0003
+2026-06-16 08:51:18,536 | INFO    | TechCorpRAG    | TRACE 2200658b STEP  | embed_question            0.12s  tokens=12  Rs.0.0001
+2026-06-16 08:51:18,587 | INFO    | TechCorpRAG    | TRACE 2200658b STEP  | vector_search             0.09s  tokens=0  Rs.0.0000
+2026-06-16 08:51:18,638 | INFO    | TechCorpRAG    | TRACE 2200658b STEP  | llm_generate              1.30s  tokens=180  Rs.0.0022
+2026-06-16 08:51:18,639 | INFO    | TechCorpRAG    | TRACE 2200658b END   | 0.21s  Rs.0.0026  sources=['HR Analytics']
+2026-06-16 08:51:18,641 | INFO    | TechCorpRAG    | TRACE 5c656f7c START | Q: Latest best practices for retention?
+2026-06-16 08:51:18,693 | INFO    | TechCorpRAG    | TRACE 5c656f7c STEP  | router_classify           0.08s  tokens=45  Rs.0.0003
+2026-06-16 08:51:18,775 | INFO    | TechCorpRAG    | TRACE 5c656f7c STEP  | embed_question            0.12s  tokens=12  Rs.0.0001
+2026-06-16 08:51:18,833 | INFO    | TechCorpRAG    | TRACE 5c656f7c STEP  | vector_search             0.09s  tokens=0  Rs.0.0000
+2026-06-16 08:51:18,886 | INFO    | TechCorpRAG    | TRACE 5c656f7c STEP  | llm_generate              2.10s  tokens=280  Rs.0.0035
+2026-06-16 08:51:18,888 | INFO    | TechCorpRAG    | TRACE 5c656f7c END   | 0.25s  Rs.0.0039  sources=['Web Reference', 'HR Analytics']
+2026-06-16 08:51:18,896 | INFO    | TechCorpRAG    | Observability data saved to D13_observability.json

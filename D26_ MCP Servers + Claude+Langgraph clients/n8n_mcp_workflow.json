@@ -1,0 +1,159 @@
+{
+  "name": "D26 India MCP Server — Alert Monitor",
+  "meta": {
+    "description": "n8n workflow that calls the India MCP Server HTTP endpoint on schedule, checks food security + groundwater + drug safety for multiple districts, routes CRITICAL alerts.",
+    "how_to_run": [
+      "1. Start MCP server: python india_mcp_server.py --transport http --port 6278",
+      "2. Start n8n: npx n8n (Node.js required)",
+      "3. Open http://localhost:5678",
+      "4. Import this file: Workflows → Import from File",
+      "5. Activate the workflow",
+      "NOTE: MCP HTTP transport exposes JSON-RPC at /mcp — n8n calls individual tools via POST"
+    ],
+    "mcp_http_note": "MCP over HTTP uses JSON-RPC 2.0. Each tool call is a POST to /mcp with body: {jsonrpc:'2.0', method:'tools/call', params:{name:'tool_name', arguments:{...}}}"
+  },
+  "nodes": [
+    {
+      "parameters": {
+        "rule": { "interval": [{ "field": "hours", "hoursInterval": 6 }] }
+      },
+      "id": "trigger",
+      "name": "Every 6 Hours",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [100, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Districts to monitor — add/remove as needed\nreturn [\n  {json: {district: 'Marathwada'}},\n  {json: {district: 'Vidarbha'}},\n  {json: {district: 'Nalgonda'}},\n  {json: {district: 'Guntur'}},\n];"
+      },
+      "id": "districts",
+      "name": "Districts to Monitor",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [300, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://localhost:6278/mcp",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [{"name": "Content-Type", "value": "application/json"}]
+        },
+        "sendBody": true,
+        "contentType": "raw",
+        "rawContentType": "application/json",
+        "body": "={\n  \"jsonrpc\": \"2.0\",\n  \"method\": \"tools/call\",\n  \"params\": {\n    \"name\": \"get_weather_risk\",\n    \"arguments\": {\"district\": \"{{ $json.district }}\"}\n  },\n  \"id\": 1\n}",
+        "options": {"timeout": 30000}
+      },
+      "id": "weather",
+      "name": "Get Weather Risk",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [500, 200]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://localhost:6278/mcp",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [{"name": "Content-Type", "value": "application/json"}]
+        },
+        "sendBody": true,
+        "contentType": "raw",
+        "rawContentType": "application/json",
+        "body": "={\n  \"jsonrpc\": \"2.0\",\n  \"method\": \"tools/call\",\n  \"params\": {\n    \"name\": \"get_crop_ndvi\",\n    \"arguments\": {\"district\": \"{{ $('Districts to Monitor').item.json.district }}\"}\n  },\n  \"id\": 2\n}",
+        "options": {"timeout": 30000}
+      },
+      "id": "ndvi",
+      "name": "Get NDVI",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [500, 400]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Combine weather + NDVI results and determine risk level\nconst weatherResult = $('Get Weather Risk').item.json?.result?.content?.[0]?.text;\nconst ndviResult = $('Get NDVI').item.json?.result?.content?.[0]?.text;\n\nlet weather = {}, ndvi = {};\ntry { weather = JSON.parse(weatherResult || '{}'); } catch(e) {}\ntry { ndvi = JSON.parse(ndviResult || '{}'); } catch(e) {}\n\nconst district = $('Districts to Monitor').item.json.district;\nconst climateRisk = weather.climate_risk_level || 'UNKNOWN';\nconst ndviStatus = ndvi.ndvi_status || 'UNKNOWN';\n\nconst RANKS = {CRITICAL:4, HIGH:3, STRESS:3, MODERATE:2, LOW:1, UNKNOWN:0, HEALTHY:1};\nconst overallRisk = RANKS[climateRisk] >= RANKS[ndviStatus] ? climateRisk : ndviStatus;\nconst normalised = {'STRESS':'HIGH','HEALTHY':'LOW'}[overallRisk] || overallRisk;\n\nreturn [{\n  json: {\n    district,\n    overall_risk: normalised,\n    climate_risk: climateRisk,\n    ndvi_status: ndviStatus,\n    rainfall_deficit_pct: weather.rainfall_deficit_pct || 0,\n    ndvi_value: ndvi.ndvi || null,\n    crop: ndvi.primary_crop || 'unknown',\n    is_critical: normalised === 'CRITICAL',\n    summary: `${district}: Risk=${normalised} | NDVI=${ndviStatus} | Rainfall deficit=${weather.rainfall_deficit_pct || 0}%`\n  }\n}];"
+      },
+      "id": "combine",
+      "name": "Combine & Score Risk",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [720, 300]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {"caseSensitive": false},
+          "conditions": [
+            {
+              "leftValue": "={{ $json.overall_risk }}",
+              "rightValue": "CRITICAL",
+              "operator": {"type": "string", "operation": "equals"}
+            }
+          ]
+        }
+      },
+      "id": "if-critical",
+      "name": "IF CRITICAL",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [940, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://localhost:6278/mcp",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [{"name": "Content-Type", "value": "application/json"}]
+        },
+        "sendBody": true,
+        "contentType": "raw",
+        "rawContentType": "application/json",
+        "body": "={\n  \"jsonrpc\": \"2.0\",\n  \"method\": \"tools/call\",\n  \"params\": {\n    \"name\": \"log_alert\",\n    \"arguments\": {\n      \"district\": \"{{ $json.district }}\",\n      \"risk_level\": \"CRITICAL\",\n      \"alert_type\": \"FOOD_SECURITY\",\n      \"details\": \"{{ $json.summary }}\"\n    }\n  },\n  \"id\": 3\n}"
+      },
+      "id": "log-critical",
+      "name": "Log to DB + Supabase",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [1160, 200]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Format CRITICAL alert for notification\nconst d = $input.first().json;\nreturn [{\n  json: {\n    alert: `🚨 CRITICAL FOOD SECURITY ALERT\\n` +\n           `District: ${d.district}\\n` +\n           `NDVI: ${d.ndvi_status} (${d.ndvi_value})\\n` +\n           `Rainfall Deficit: ${d.rainfall_deficit_pct}%\\n` +\n           `Crop at Risk: ${d.crop}\\n` +\n           `Time: ${new Date().toISOString()}\\n\\n` +\n           `Activate PMFBY crop insurance + alert state agriculture dept`,\n    district: d.district,\n    risk: 'CRITICAL'\n  }\n}];"
+      },
+      "id": "format-alert",
+      "name": "Format CRITICAL Alert",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1160, 380]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Log routine status\nconst d = $input.first().json;\nconsole.log(`Status: ${d.district} — ${d.overall_risk}`);\nreturn [{json: {status: 'logged', district: d.district, risk: d.overall_risk}}];"
+      },
+      "id": "log-routine",
+      "name": "Log Routine Status",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1160, 480]
+    }
+  ],
+  "connections": {
+    "Every 6 Hours":       {"main": [[{"node": "Districts to Monitor", "type": "main", "index": 0}]]},
+    "Districts to Monitor":{"main": [[{"node": "Get Weather Risk", "type": "main", "index": 0},
+                                      {"node": "Get NDVI", "type": "main", "index": 0}]]},
+    "Get Weather Risk":    {"main": [[{"node": "Combine & Score Risk", "type": "main", "index": 0}]]},
+    "Get NDVI":            {"main": [[{"node": "Combine & Score Risk", "type": "main", "index": 0}]]},
+    "Combine & Score Risk":{"main": [[{"node": "IF CRITICAL", "type": "main", "index": 0}]]},
+    "IF CRITICAL":         {"main": [
+      [{"node": "Log to DB + Supabase", "type": "main", "index": 0}],
+      [{"node": "Log Routine Status", "type": "main", "index": 0}]
+    ]},
+    "Log to DB + Supabase":{"main": [[{"node": "Format CRITICAL Alert", "type": "main", "index": 0}]]}
+  },
+  "settings": {"executionOrder": "v1"}
+}

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TechCorpHR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <CompanyInfo>
+    <Name>TechCorp India Pvt Ltd</Name>
+    <HeadquarterCity>Hyderabad</HeadquarterCity>
+    <EstablishedYear>2011</EstablishedYear>
+    <TotalEmployees>1470</TotalEmployees>
+  </CompanyInfo>
+  <Policies>
+    <Policy id="HR-001">
+      <Title>Work From Home</Title>
+      <Eligibility>Employees completing 6-month probation</Eligibility>
+      <MaxDaysPerWeek>3</MaxDaysPerWeek>
+      <RequiresManagerApproval>true</RequiresManagerApproval>
+    </Policy>
+    <Policy id="HR-002">
+      <Title>Leave Entitlement</Title>
+      <AnnualLeave>24</AnnualLeave>
+      <SickLeave>12</SickLeave>
+      <MaternityLeave>180</MaternityLeave>
+      <PaternityLeave>15</PaternityLeave>
+    </Policy>
+    <Policy id="HR-003">
+      <Title>Performance Appraisal</Title>
+      <Cycle>Annual</Cycle>
+      <RatingScale>1 to 5</RatingScale>
+      <SalaryHikeRange>8 to 20 percent based on rating</SalaryHikeRange>
+    </Policy>
+  </Policies>
+  <Employees>
+    <Employee id="E001">
+      <Name>Priya Kumar</Name>
+      <Department>Sales</Department>
+      <Role>Sales Executive</Role>
+      <MonthlyIncomINR>58000</MonthlyIncomINR>
+      <AttritionRisk>HIGH</AttritionRisk>
+      <YearsAtCompany>2</YearsAtCompany>
+    </Employee>
+    <Employee id="E002">
+      <Name>Arun Sharma</Name>
+      <Department>R&amp;D</Department>
+      <Role>Research Scientist</Role>
+      <MonthlyIncomINR>91000</MonthlyIncomINR>
+      <AttritionRisk>LOW</AttritionRisk>
+      <YearsAtCompany>6</YearsAtCompany>
+    </Employee>
+  </Employees>
+</TechCorpHR>

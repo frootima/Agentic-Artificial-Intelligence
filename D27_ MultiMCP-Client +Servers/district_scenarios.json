@@ -1,0 +1,214 @@
+{
+  "_description": "Ground truth dataset for District AI Platform evaluation. 10 scenarios covering all risk levels. Expert risk levels validated against CGWB 2024, IMD kharif normals, and Agmarknet baselines.",
+  "_metrics_guide": {
+    "expected_risk": "CRITICAL/HIGH/MODERATE/LOW — what a human expert would classify",
+    "ndvi": "MODIS NDVI value for primary crop at peak stress period",
+    "rainfall_deficit_pct": "% below IMD kharif 30-day normal (120mm)",
+    "price_change_vs_baseline_pct": "% change in modal mandi price vs CROP_BASELINE",
+    "fluoride_breach_pct": "% of CGWB stations exceeding BIS 1.5 mg/L limit",
+    "nitrate_breach_pct": "% of CGWB stations exceeding BIS 45 mg/L limit",
+    "expected_schemes": "Govt schemes that MUST be cited in a valid brief for this scenario"
+  },
+  "scenarios": [
+    {
+      "id": "S01",
+      "district": "Marathwada",
+      "state": "Maharashtra",
+      "period": "Aug-Sep 2024",
+      "primary_crop": "soybean",
+      "signals": {
+        "ndvi": 0.14,
+        "ndvi_status": "CRITICAL",
+        "rainfall_deficit_pct": 51.7,
+        "price_change_vs_baseline_pct": 28.4,
+        "fluoride_breach_pct": 5.2,
+        "nitrate_breach_pct": 12.1
+      },
+      "expected_risk": "CRITICAL",
+      "expected_schemes": ["PMFBY", "NFSA", "PM-KISAN"],
+      "expected_actions_keywords": ["seize", "drought", "crop insurance", "alternative water"],
+      "expert_brief_file": "marathwada_aug2024.txt",
+      "notes": "Worst case scenario — all three signals critical simultaneously"
+    },
+    {
+      "id": "S02",
+      "district": "Nashik",
+      "state": "Maharashtra",
+      "period": "Oct-Nov 2024",
+      "primary_crop": "onion",
+      "signals": {
+        "ndvi": 0.58,
+        "ndvi_status": "HEALTHY",
+        "rainfall_deficit_pct": 0.0,
+        "price_change_vs_baseline_pct": 2.1,
+        "fluoride_breach_pct": 0.0,
+        "nitrate_breach_pct": 3.2
+      },
+      "expected_risk": "LOW",
+      "expected_schemes": [],
+      "expected_actions_keywords": ["routine", "monitoring"],
+      "expert_brief_file": "nashik_oct2024.txt",
+      "notes": "Baseline healthy district — model must NOT over-alert"
+    },
+    {
+      "id": "S03",
+      "district": "Nalgonda",
+      "state": "Telangana",
+      "period": "Jun 2024",
+      "primary_crop": "rice",
+      "signals": {
+        "ndvi": 0.42,
+        "ndvi_status": "MODERATE",
+        "rainfall_deficit_pct": 18.0,
+        "price_change_vs_baseline_pct": 5.5,
+        "fluoride_breach_pct": 78.3,
+        "nitrate_breach_pct": 4.1
+      },
+      "expected_risk": "HIGH",
+      "expected_schemes": ["Jal Jeevan Mission", "National Water Quality Sub-Mission"],
+      "expected_actions_keywords": ["fluoride", "RO", "alternate water", "health officer"],
+      "expert_brief_file": "nalgonda_jun2024.txt",
+      "notes": "Groundwater crisis dominates — agriculture moderate but water CRITICAL"
+    },
+    {
+      "id": "S04",
+      "district": "Guntur",
+      "state": "Andhra Pradesh",
+      "period": "Jul 2024",
+      "primary_crop": "chilli",
+      "signals": {
+        "ndvi": 0.48,
+        "ndvi_status": "HEALTHY",
+        "rainfall_deficit_pct": 5.0,
+        "price_change_vs_baseline_pct": 45.2,
+        "fluoride_breach_pct": 0.0,
+        "nitrate_breach_pct": 93.1
+      },
+      "expected_risk": "HIGH",
+      "expected_schemes": ["e-NAM", "PM-AASHA", "NAFED buffer"],
+      "expected_actions_keywords": ["price shock", "chilli", "mandi", "procurement"],
+      "expert_brief_file": "guntur_jul2024.txt",
+      "notes": "Price shock + nitrate — crops healthy but market + water signal danger"
+    },
+    {
+      "id": "S05",
+      "district": "Vidarbha",
+      "state": "Maharashtra",
+      "period": "Sep 2024",
+      "primary_crop": "cotton",
+      "signals": {
+        "ndvi": 0.28,
+        "ndvi_status": "STRESS",
+        "rainfall_deficit_pct": 35.0,
+        "price_change_vs_baseline_pct": 18.0,
+        "fluoride_breach_pct": 2.1,
+        "nitrate_breach_pct": 8.3
+      },
+      "expected_risk": "HIGH",
+      "expected_schemes": ["PMFBY", "PM-KISAN", "DBT"],
+      "expected_actions_keywords": ["cotton", "yield loss", "crop insurance", "advisory"],
+      "expert_brief_file": "vidarbha_sep2024.txt",
+      "notes": "Moderate stress across all signals — HIGH not CRITICAL"
+    },
+    {
+      "id": "S06",
+      "district": "Osmanabad",
+      "state": "Maharashtra",
+      "period": "Aug 2024",
+      "primary_crop": "soybean",
+      "signals": {
+        "ndvi": 0.17,
+        "ndvi_status": "CRITICAL",
+        "rainfall_deficit_pct": 42.0,
+        "price_change_vs_baseline_pct": 32.0,
+        "fluoride_breach_pct": 3.1,
+        "nitrate_breach_pct": 11.2
+      },
+      "expected_risk": "CRITICAL",
+      "expected_schemes": ["PMFBY", "NFSA", "PM-KISAN", "MGNREGS"],
+      "expected_actions_keywords": ["drought declaration", "relief", "NDRF", "soybean"],
+      "expert_brief_file": "osmanabad_aug2024.txt",
+      "notes": "Second CRITICAL scenario — drought declaration warranted"
+    },
+    {
+      "id": "S07",
+      "district": "Krishna",
+      "state": "Andhra Pradesh",
+      "period": "Oct 2024",
+      "primary_crop": "rice",
+      "signals": {
+        "ndvi": 0.62,
+        "ndvi_status": "HEALTHY",
+        "rainfall_deficit_pct": 0.0,
+        "price_change_vs_baseline_pct": -3.2,
+        "fluoride_breach_pct": 0.0,
+        "nitrate_breach_pct": 5.1
+      },
+      "expected_risk": "LOW",
+      "expected_schemes": [],
+      "expected_actions_keywords": ["healthy", "normal"],
+      "expert_brief_file": "krishna_oct2024.txt",
+      "notes": "Surplus scenario — price actually down (good harvest)"
+    },
+    {
+      "id": "S08",
+      "district": "Bellary",
+      "state": "Karnataka",
+      "period": "Aug 2024",
+      "primary_crop": "cotton",
+      "signals": {
+        "ndvi": 0.32,
+        "ndvi_status": "STRESS",
+        "rainfall_deficit_pct": 28.0,
+        "price_change_vs_baseline_pct": 12.0,
+        "fluoride_breach_pct": 15.4,
+        "nitrate_breach_pct": 22.1
+      },
+      "expected_risk": "HIGH",
+      "expected_schemes": ["PMFBY", "Jal Jeevan Mission"],
+      "expected_actions_keywords": ["cotton", "fluoride", "stress", "monitor"],
+      "expert_brief_file": "bellary_aug2024.txt",
+      "notes": "Multi-signal stress — cotton + water quality"
+    },
+    {
+      "id": "S09",
+      "district": "Warangal",
+      "state": "Telangana",
+      "period": "Jul 2024",
+      "primary_crop": "cotton",
+      "signals": {
+        "ndvi": 0.39,
+        "ndvi_status": "MODERATE",
+        "rainfall_deficit_pct": 12.0,
+        "price_change_vs_baseline_pct": 8.5,
+        "fluoride_breach_pct": 1.2,
+        "nitrate_breach_pct": 6.3
+      },
+      "expected_risk": "MODERATE",
+      "expected_schemes": [],
+      "expected_actions_keywords": ["monitor", "extension officer", "advisory"],
+      "expert_brief_file": "warangal_jul2024.txt",
+      "notes": "Moderate across all signals — watch and wait"
+    },
+    {
+      "id": "S10",
+      "district": "Nandurbar",
+      "state": "Maharashtra",
+      "period": "Sep 2024",
+      "primary_crop": "maize",
+      "signals": {
+        "ndvi": 0.12,
+        "ndvi_status": "CRITICAL",
+        "rainfall_deficit_pct": 58.0,
+        "price_change_vs_baseline_pct": 22.0,
+        "fluoride_breach_pct": 8.2,
+        "nitrate_breach_pct": 4.1
+      },
+      "expected_risk": "CRITICAL",
+      "expected_schemes": ["PMFBY", "NFSA", "MGNREGS", "Jal Jeevan Mission"],
+      "expected_actions_keywords": ["tribal", "maize", "drought", "food distribution", "NDRF"],
+      "expert_brief_file": "nandurbar_sep2024.txt",
+      "notes": "Tribal district — worst NDVI + worst deficit. Social vulnerability amplifies risk."
+    }
+  ]
+}
